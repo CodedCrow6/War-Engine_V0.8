@@ -1,0 +1,63 @@
+{
+  "Textures": {
+    "Hair Mask": "Insurgency/Content/Animated/Characters/Shared/FaceHair/HairMask/T_CH_3P_GEN_HairMask.T_CH_3P_GEN_HairMask",
+    "PM_SpecularMasks": "Insurgency/Content/Animated/Characters/Shared/FaceHair/HairMask/T_CH_3P_GEN_HairMask.T_CH_3P_GEN_HairMask",
+    "T_CH_3P_GEN_HairMask": "Insurgency/Content/Animated/Characters/Shared/FaceHair/HairMask/T_CH_3P_GEN_HairMask.T_CH_3P_GEN_HairMask",
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Security/HEAD/American/Textures/T_CH_3P_SEC_HEAD_American01_ML_BC.T_CH_3P_SEC_HEAD_American01_ML_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Security/HEAD/American/Textures/T_CH_3P_SEC_HEAD_American01_ML_BC.T_CH_3P_SEC_HEAD_American01_ML_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Security/HEAD/American/Textures/T_CH_3P_SEC_HEAD_American01_ML_M.T_CH_3P_SEC_HEAD_American01_ML_M",
+    "T_CH_3P_SEC_HEAD_American01_ML_M": "Insurgency/Content/Animated/Characters/Security/HEAD/American/Textures/T_CH_3P_SEC_HEAD_American01_ML_M.T_CH_3P_SEC_HEAD_American01_ML_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Security/HEAD/American/Textures/T_CH_3P_SEC_HEAD_American01_ML_N.T_CH_3P_SEC_HEAD_American01_ML_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Security/HEAD/American/Textures/T_CH_3P_SEC_HEAD_American01_ML_N.T_CH_3P_SEC_HEAD_American01_ML_N"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 5,
+    "Colors": {
+      "RootColor": {
+        "R": 0.015625,
+        "G": 0.003799,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "210C00"
+      },
+      "Skin Tint": {
+        "R": 0.786458,
+        "G": 0.630126,
+        "B": 0.474506,
+        "A": 1.0,
+        "Hex": "E6D0B7"
+      }
+    },
+    "Scalars": {
+      "Hair Alpha": 0.0,
+      "Goatee Alpha": 0.0,
+      "Beard Alpha": 0.0,
+      "Mutton Chops Alpha": 0.0,
+      "RoughnessMax": 1.04329,
+      "RoughnessMin": 0.209524,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Use Hair Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_SubsurfaceProfile",
+        "OpacityMaskClipValue": 0.3333
+      },
+      "SubsurfaceProfile": {
+        "ObjectName": "SubsurfaceProfile'SSP_SEC_HEAD_Testing'",
+        "ObjectPath": "Insurgency/Content/Animated/Shared/Materials/ProductionMaterials/SSP_SEC_HEAD_Testing.0"
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

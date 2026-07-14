@@ -1,0 +1,48 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Aviators/Textures/T_CH_3P_INS_EYE_Aviator_BC.T_CH_3P_INS_EYE_Aviator_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Aviators/Textures/T_CH_3P_INS_EYE_Aviator_BC.T_CH_3P_INS_EYE_Aviator_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Aviators/Textures/T_CH_3P_INS_EYE_Aviator_M.T_CH_3P_INS_EYE_Aviator_M",
+    "T_CH_3P_INS_EYE_Aviator_M": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Aviators/Textures/T_CH_3P_INS_EYE_Aviator_M.T_CH_3P_INS_EYE_Aviator_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Aviators/Textures/T_CH_3P_INS_EYE_Aviator_N.T_CH_3P_INS_EYE_Aviator_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Aviators/Textures/T_CH_3P_INS_EYE_Aviator_N.T_CH_3P_INS_EYE_Aviator_N"
+  },
+  "Parameters": {
+    "BlendMode": 5,
+    "ShadingModel": 0,
+    "Colors": {
+      "Colour Maskless": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "FF0000"
+      }
+    },
+    "Scalars": {
+      "Reflective Color Boost": 9.0,
+      "Reflective Mix": 0.05,
+      "Roughness Power": 1.5,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Alpha in Albedo": true,
+      "Glass": true,
+      "Invert Metalness for Transmission": true,
+      "Enable Coating": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_AlphaComposite",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

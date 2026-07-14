@@ -1,0 +1,38 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Weapons/Explosives/IED/Textures/T_1P_IED_DET_D.T_1P_IED_DET_D",
+    "Albedo": "Insurgency/Content/Animated/Weapons/Explosives/IED/Textures/T_1P_IED_DET_D.T_1P_IED_DET_D",
+    "PM_Emissive": "Insurgency/Content/Animated/Weapons/Explosives/IED/Textures/T_1P_IED_DET_E.T_1P_IED_DET_E",
+    "Emissive": "Insurgency/Content/Animated/Weapons/Explosives/IED/Textures/T_1P_IED_DET_E.T_1P_IED_DET_E",
+    "PM_Normals": "Insurgency/Content/Animated/Weapons/Explosives/IED/Textures/T_1P_IED_DET_N.T_1P_IED_DET_N",
+    "Normal": "Insurgency/Content/Animated/Weapons/Explosives/IED/Textures/T_1P_IED_DET_N.T_1P_IED_DET_N",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Weapons/Generic/Base/Textures/T_1P_BlankTest_M.T_1P_BlankTest_M",
+    "T_1P_BlankTest_M": "Insurgency/Content/Animated/Weapons/Generic/Base/Textures/T_1P_BlankTest_M.T_1P_BlankTest_M"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "Adjust Emissive": 0.3,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Use Emissive Map?": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "DitheredLODTransition": true,
+        "BlendMode": "BLEND_Masked",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": true,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

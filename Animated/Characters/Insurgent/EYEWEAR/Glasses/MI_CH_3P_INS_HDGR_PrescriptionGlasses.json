@@ -1,0 +1,57 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/T_CH_3P_INS_EYE_PrescriptionGlasses_BC.T_CH_3P_INS_EYE_PrescriptionGlasses_BC",
+    "T_CH_3P_INS_EYE_PrescriptionGlasses_BC": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/T_CH_3P_INS_EYE_PrescriptionGlasses_BC.T_CH_3P_INS_EYE_PrescriptionGlasses_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/T_CH_3P_INS_EYE_PrescriptionGlasses_M.T_CH_3P_INS_EYE_PrescriptionGlasses_M",
+    "T_CH_3P_INS_EYE_PrescriptionGlasses_M": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/T_CH_3P_INS_EYE_PrescriptionGlasses_M.T_CH_3P_INS_EYE_PrescriptionGlasses_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/T_CH_3P_INS_EYE_PrescriptionGlasses_N.T_CH_3P_INS_EYE_PrescriptionGlasses_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/T_CH_3P_INS_EYE_PrescriptionGlasses_N.T_CH_3P_INS_EYE_PrescriptionGlasses_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/T_CH_3P_INS_PrescriptionGlasses_MK.T_CH_3P_INS_PrescriptionGlasses_MK",
+    "T_CH_3P_INS_PrescriptionGlasses_MK": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/T_CH_3P_INS_PrescriptionGlasses_MK.T_CH_3P_INS_PrescriptionGlasses_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.1,
+        "G": 0.084225,
+        "B": 0.072957,
+        "A": 1.0,
+        "Hex": "59524C"
+      },
+      "Colour Maskless": {
+        "R": 1.0,
+        "G": 0.277631,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "FF9000"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 1.0,
+      "Dirt Roughness": 0.75,
+      "Metalness Input": 0.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Dirt to Roughness": true,
+      "Use Maskless": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

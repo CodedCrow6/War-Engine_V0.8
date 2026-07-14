@@ -1,0 +1,324 @@
+{
+  "optics": {
+	"ACOG": {
+	  "origin": "United States (Trijicon)",
+	  "type": "Fixed Power Magnified Sight (4x)",
+	  "description": "A rugged, prism-based scope widely used by NATO forces. It features an illuminated reticle that does not require batteries. It provides a clear picture at medium ranges but has a narrow field of view.",
+	  "gameplay_role": "Medium-range engagements. Good for maintaining target acquisition while moving."
+	},
+	"ANPEQ": {
+	  "origin": "United States",
+	  "type": "Laser Aim Module / IR Illuminator",
+	  "description": "Not a scope, but an attachment mounted on the side or top of a weapon. It projects a visible laser and an infrared laser for night vision goggles.",
+	  "gameplay_role": "Hip-fire accuracy and target marking. Essential for CQC."
+	},
+	"EXPS": {
+	  "origin": "United States (EOTech)",
+	  "type": "Holographic Weapon Sight (1x)",
+	  "description": "A boxy, non-magnified sight that projects a holographic reticle onto a glass lens. It offers a wide field of view and fast target acquisition with a 68 MOA ring and 1 MOA dot.",
+	  "gameplay_role": "Close-to-medium range. Excellent for situational awareness due to the large viewing window."
+	},
+	"HMR": {
+	  "origin": "United States (Trijicon)",
+	  "type": "Hybrid Magnified Optic (1x/4x)",
+	  "description": "A versatile optic that combines a red dot sight for close quarters with a 4x magnifier for longer ranges. The user can switch between the two modes instantly.",
+	  "gameplay_role": "Versatility. Ideal for players who expect to engage targets at both close and medium distances."
+	},
+	"KOBRA": {
+	  "origin": "Soviet Union/Russia",
+	  "type": "Reflex Sight (1x)",
+	  "description": "A classic Russian open reflex sight often seen on AK-series rifles. It uses a simple red dot or chevron reticle projected onto a curved lens.",
+	  "gameplay_role": "Close-quarters combat on Eastern-bloc weapons. Fast target acquisition."
+	},
+	"LEOPARD": {
+	  "origin": "United States (Leupold)",
+	  "type": "Variable Power Sniper Scope",
+	  "description": "A high-quality, variable-zoom rifle scope used by snipers and designated marksmen. It features adjustable turrets for windage and elevation and often includes a mil-dot reticle.",
+	  "gameplay_role": "Long-range precision. Requires steady aim and knowledge of bullet drop."
+	},
+	"MICRO": {
+	  "origin": "Sweden (Aimpoint)",
+	  "type": "Miniature Red Dot Sight (1x)",
+	  "description": "A very small, lightweight red dot sight often used on pistols, SMGs, or as a backup sight on rifles. It has a low profile and is highly durable.",
+	  "gameplay_role": "Compact aiming solution. Great for weapons where space is limited."
+	},
+	"MRO": {
+	  "origin": "United States (Trijicon)",
+	  "type": "Enclosed Red Dot Sight (1x)",
+	  "description": "Similar to the RMR but with a larger lens and enclosed emitter design. It is designed to be rugged and resistant to debris. The large lens makes it easier to find the dot quickly.",
+	  "gameplay_role": "Fast close-quarters aiming. More durable than open reflex sights."
+	},
+	"OZ5": {
+	  "origin": "Soviet Union/Russia",
+	  "type": "Fixed Power Sniper Scope (4x)",
+	  "description": "The standard optic for the SVD Dragunov sniper rifle. It features a distinctive illuminated reticle with range-finding stadia lines.",
+	  "gameplay_role": "Designated Marksman Rifle (DMR) engagements. Iconic for Soviet-era sniping."
+	},
+	"POSP": {
+	  "origin": "Soviet Union/Russia",
+	  "type": "Open Reflex Sight (1x)",
+	  "description": "A generic term often used for various Russian open sights, similar to the Kobra but sometimes simpler. It projects a red dot onto a lens.",
+	  "gameplay_role": "Basic close-quarters aiming for Eastern-bloc weapons."
+	},
+	"PRO": {
+	  "origin": "Sweden (Aimpoint)",
+	  "type": "Professional Red Dot Sight (1x)",
+	  "description": "A mid-tier red dot sight designed for law enforcement and military use. It features a large lens and a robust housing. It is known for its reliability and clear glass.",
+	  "gameplay_role": "Reliable all-purpose red dot. Good balance of speed and durability."
+	},
+	"PU": {
+	  "origin": "Soviet Union/Russia",
+	  "type": "Fixed Power Sniper Scope (3.5x/4x)",
+	  "description": "The classic scope used on the Mosin-Nagant sniper rifle during WWII. It is a simple, rugged tube scope with a basic crosshair or post reticle.",
+	  "gameplay_role": "Historical or budget sniping. Low magnification but very clear image."
+	},
+	"RMR": {
+	  "origin": "United States (Trijicon)",
+	  "type": "Miniature Red Dot Sight (1x)",
+	  "description": "A tiny, battery-powered red dot sight commonly mounted on pistols. It has a small footprint and is designed for rapid target acquisition at close range.",
+	  "gameplay_role": "Pistol accuracy. Allows for precise shots with handguns."
+	},
+	"SRO": {
+	  "origin": "United States (Trijicon)",
+	  "type": "Enclosed Red Dot Sight (1x)",
+	  "description": "Designed specifically for special operations forces. It has a unique shape that allows for a wide field of view and is compatible with night vision devices.",
+	  "gameplay_role": "High-end CQC optic. Fast and reliable in low-light conditions."
+	},
+	"VUDU": {
+	  "origin": "Germany/USA (Steiner)",
+	  "type": "Variable Power Precision Scope",
+	  "description": "A high-end tactical scope used by precision shooters. It features excellent glass clarity, illuminated reticles, and precise adjustment turrets.",
+	  "gameplay_role": "Long-range precision. Best for dedicated sniper roles where every shot counts."
+	}
+  },
+  "weapons": {
+	"AK12": {
+	  "origin": "Russia",
+	  "type": "Assault Rifle (5.45x39mm)",
+	  "description": "The modern successor to the AK-74. It features improved ergonomics, a Picatinny rail for attachments, and better accuracy than older AK models.",
+	  "gameplay_role": "Modern Eastern-bloc assault rifle. Balanced stats with good customization options."
+	},
+	"AKM": {
+	  "origin": "Soviet Union",
+	  "type": "Assault Rifle (7.62x39mm)",
+	  "description": "A modernized version of the original AK-47. It uses the heavier 7.62mm round, which has more stopping power and penetration than the 5.45mm AK-74, but with more recoil.",
+	  "gameplay_role": "High-damage assault rifle. Harder to control than the AK-74 but more lethal per shot."
+	},
+	"AKS-74U": {
+	  "origin": "Soviet Union",
+	  "type": "Compact Assault Rifle (5.45x39mm)",
+	  "description": "A shortened 'Krakov' version of the AK-74 designed for vehicle crews and special forces. It has a very short barrel, resulting in high muzzle flash and reduced range.",
+	  "gameplay_role": "Close-quarters combat (CQC). High fire rate, high recoil, poor long-range performance."
+	},
+	"Colt-1911": {
+	  "origin": "United States",
+	  "type": "Semi-Automatic Pistol (.45 ACP)",
+	  "description": "A legendary .45 caliber pistol used by the US military for decades. It has high stopping power but a low magazine capacity (7+1 rounds).",
+	  "gameplay_role": "High-damage sidearm. Good for finishing off wounded enemies but requires accurate shooting."
+	},
+	"Glock-17": {
+	  "origin": "Austria",
+	  "type": "Semi-Automatic Pistol (9x19mm)",
+	  "description": "The most common modern military pistol. It uses a polymer frame, making it lightweight. It has a high magazine capacity (17+1 rounds) and is extremely reliable.",
+	  "gameplay_role": "Standard sidearm. High capacity, moderate damage, easy to control."
+	},
+	"KAR-21": {
+	  "origin": "Israel/USA",
+	  "type": "Bullpup Assault Rifle (5.56x45mm)",
+	  "description": "A compact bullpup rifle that places the action behind the trigger group. This allows for a full-length barrel in a short overall package.",
+	  "gameplay_role": "Compact assault rifle. Good for urban environments where length is a constraint."
+	},
+	"KP-31": {
+	  "origin": "Soviet Union",
+	  "type": "Submachine Gun (7.62x25mm)",
+	  "description": "Also known as the PPSh-41 or 'Burp Gun', this is a WWII-era SMG with a distinctive drum magazine. It has a high rate of fire and large magazine capacity.",
+	  "gameplay_role": "Historical CQC weapon. High volume of fire, best for spraying at close range."
+	},
+	"M4A1": {
+	  "origin": "United States",
+	  "type": "Carbine Assault Rifle (5.56x45mm)",
+	  "description": "The standard carbine variant of the M16. It is lightweight, modular, and highly customizable. It offers a good balance of range, accuracy, and controllability.",
+	  "gameplay_role": "Versatile Western assault rifle. The 'jack-of-all-trades' weapon for most situations."
+	},
+	"M78": {
+	  "origin": "Generic/NATO",
+	  "type": "Light Machine Gun (7.62x51mm)",
+	  "description": "A belt-fed or high-capacity magazine LMG designed for sustained fire. It has high recoil and is slow to aim, but it can suppress enemies and penetrate light cover.",
+	  "gameplay_role": "Suppression and area denial. Best used from a prone position or behind cover."
+	},
+	"MAKAROV": {
+	  "origin": "Soviet Union",
+	  "type": "Semi-Automatic Pistol (9x18mm)",
+	  "description": "The standard Soviet sidearm for decades. It is compact, simple, and reliable. The 9x18mm round has moderate stopping power.",
+	  "gameplay_role": "Standard Eastern-bloc sidearm. Reliable and compact, but outclassed by modern 9mm pistols."
+	},
+	"MK18": {
+	  "origin": "United States",
+	  "type": "Close Quarters Battle Receiver (5.56x45mm)",
+	  "description": "A specialized variant of the M4 designed for Navy SEALs. It has a shorter barrel (10.3 inches) for extreme maneuverability in boats and buildings.",
+	  "gameplay_role": "Elite CQC carbine. Faster handling than the M4A1 but less effective at long range."
+	},
+	"Mosin": {
+	  "origin": "Russia",
+	  "type": "Bolt-Action Sniper Rifle (7.62x54mmR)",
+	  "description": "A historic bolt-action rifle used extensively in WWII. It is powerful and accurate but slow to fire. It often uses a PU scope or iron sights.",
+	  "gameplay_role": "Historical sniping. High damage per shot, slow rate of fire. Requires patience and precision."
+	},
+	"MP5": {
+	  "origin": "Germany (Heckler & Koch)",
+	  "type": "Submachine Gun (9x19mm)",
+	  "description": "The gold standard for SMGs. It is incredibly accurate, has low recoil, and is highly reliable. It is used by police and military units worldwide for CQC.",
+	  "gameplay_role": "Precise CQC weapon. Easy to control, effective at close-to-medium range."
+	},
+	"MP5K": {
+	  "origin": "Germany (Heckler & Koch)",
+	  "type": "Compact Submachine Gun (9x19mm)",
+	  "description": "A shortened version of the MP5 designed for concealed carry or vehicle crews. It has a vertical foregrip and no stock. It is very compact but has higher recoil.",
+	  "gameplay_role": "Ultra-compact CQC. High mobility, harder to control than the full-size MP5."
+	},
+	"MP5SD": {
+	  "origin": "Germany (Heckler & Koch)",
+	  "type": "Suppressed Submachine Gun (9x19mm)",
+	  "description": "An MP5 with an integrated suppressor. It is significantly quieter than other firearms, making it ideal for stealth operations. The suppressor also reduces muzzle flash.",
+	  "gameplay_role": "Stealth CQC. Allows the player to engage enemies without alerting others nearby."
+	},
+	"MP7": {
+	  "origin": "Germany (Heckler & Koch)",
+	  "type": "Personal Defense Weapon (4.6x30mm)",
+	  "description": "A modern PDW designed to replace pistols and SMGs. It uses a small, high-velocity round that can penetrate body armor. It is extremely compact and has low recoil.",
+	  "gameplay_role": "Armor-piercing CQC. Effective against armored targets at close range."
+	},
+	"Remington-870": {
+	  "origin": "United States",
+	  "type": "Pump-Action Shotgun (12 Gauge)",
+	  "description": "The most common combat shotgun in the world. It is reliable, powerful, and versatile. It can fire buckshot for CQC or slugs for longer range.",
+	  "gameplay_role": "Devastating CQC weapon. One-shot kill potential at close range, but slow to reload."
+	},
+	"RK-62": {
+	  "origin": "Finland",
+	  "type": "Assault Rifle (7.62x39mm)",
+	  "description": "A Finnish licensed copy of the AKM. It is known for higher build quality and better accuracy than the standard Soviet AKM. It features distinctive iron sights.",
+	  "gameplay_role": "High-quality Eastern-bloc rifle. More accurate than the AKM, with similar damage."
+	},
+	"RK-95": {
+	  "origin": "Finland",
+	  "type": "Assault Rifle (7.62x39mm)",
+	  "description": "A modernized Finnish assault rifle based on the Valmet RK-62. It features a folding stock, Picatinny rails, and improved ergonomics.",
+	  "gameplay_role": "Modernized AK platform. Good balance of power and customization."
+	},
+	"SVD": {
+	  "origin": "Soviet Union",
+	  "type": "Designated Marksman Rifle (7.62x54mmR)",
+	  "description": "A semi-automatic sniper rifle used for squad-level support. It is less accurate than a bolt-action rifle but allows for faster follow-up shots. It is typically equipped with a PSO-1 scope.",
+	  "gameplay_role": "Medium-to-long range support. Faster firing than bolt-actions, good for engaging multiple targets."
+	},
+	"VSS": {
+	  "origin": "Soviet Union",
+	  "type": "Suppressed Sniper Rifle (9x39mm)",
+	  "description": "A specialized silent sniper rifle used by Spetsnaz. It has an integrated suppressor and fires a heavy subsonic round. It is effective for stealth eliminations but has a short effective range.",
+	  "gameplay_role": "Stealth sniping. Silent kills at short-to-medium range. Requires leading targets due to slow bullet velocity."
+	}
+  },
+  "throwables": {
+	"F1": {
+	  "origin": "Soviet Union/Russia",
+	  "type": "Defensive Fragmentation Grenade",
+	  "description": "Distinctive lemon-shaped grenade with a heavy cast-iron body. It creates large, deadly shrapnel with a lethal radius of approx. 30 meters. The thrower must be behind cover to avoid self-injury.",
+	  "gameplay_role": "High damage, large area of effect. Best for clearing rooms from a doorway or defending a position."
+	},
+	"RGD-5": {
+	  "origin": "Soviet Union/Russia",
+	  "type": "Offensive Fragmentation Grenade",
+	  "description": "Smooth, egg-shaped grenade with a thin metal body and internal wire liner. Lethal radius is small (5-10 meters), allowing soldiers to throw it while advancing without needing immediate cover.",
+	  "gameplay_role": "Versatile, lower-risk fragmentation. Good for close-quarters combat where the player is moving forward."
+	},
+	"M43": {
+	  "origin": "United States",
+	  "type": "White Phosphorus Smoke Grenade",
+	  "description": "Filled with white phosphorus which ignites upon contact with air, creating a thick white smoke screen. It burns for 60-90 seconds and produces intense heat.",
+	  "gameplay_role": "Tactical utility. Used to block enemy line-of-sight, cover a retreat, or mark a landing zone."
+	},
+	"M50": {
+	  "origin": "United States",
+	  "type": "Practice Grenade",
+	  "description": "Non-lethal training device that looks like a live grenade. Uses a small black powder charge to make a loud 'bang' and a puff of smoke, but produces no shrapnel.",
+	  "gameplay_role": "Training missions or distraction. Makes noise to flush enemies out but deals zero damage."
+	},
+	"M84": {
+	  "origin": "United States",
+	  "type": "Stun Grenade (Flashbang)",
+	  "description": "Cylindrical canister producing a blinding flash (7 million candela) and deafening bang (170-180 dB). Designed to temporarily disorient senses without permanent injury.",
+	  "gameplay_role": "Disorientation. Blurs screen, mutes audio, or reverses controls for enemies looking at it."
+	},
+	"M7A3": {
+	  "origin": "United States",
+	  "type": "CS Gas Grenade (Tear Gas)",
+	  "description": "Burst-type grenade containing CS gas. Causes severe eye irritation, tearing, and coughing. Unlike smoke, it actively punishes players who stay in the area.",
+	  "gameplay_role": "Area denial. Causes damage over time (DoT) or vision blur, forcing enemies to move out of the cloud."
+	}
+  },
+  "mines": {
+	"M15": {
+	  "origin": "United States",
+	  "type": "Pressure-activated Anti-Tank Mine",
+	  "description": "Large, circular steel mine containing ~9.8kg of Composition B. Requires significant pressure (150-240kg) to detonate, making it safe from infantry but devastating to vehicles.",
+	  "gameplay_role": "Vehicle trap. Destroys tracks or hulls. Useless against infantry due to high pressure requirement."
+	},
+	"TM-62M": {
+	  "origin": "Soviet Union/Russia",
+	  "type": "Pressure-activated Anti-Tank Mine",
+	  "description": "Large, circular olive-drab mine with 7-9kg of TNT. Designed to be buried under roads. Purely pressure-activated and cannot be triggered by people walking over it.",
+	  "gameplay_role": "Standard anti-tank obstacle. High explosion power for disabling armored vehicles."
+	},
+	"PMN-2": {
+	  "origin": "Soviet Union/Russia",
+	  "type": "Pressure-activated Anti-Personnel Mine",
+	  "description": "Large, black, circular plastic mine ('Black Widow'). Difficult to detect with metal detectors. Explodes when stepped on, usually resulting in leg/foot injuries.",
+	  "gameplay_role": "Hidden infantry threat. High damage to legs. Hard to detect visually or with tools."
+	},
+	"M18_Claymore": {
+	  "origin": "United States",
+	  "type": "Directional Fragmentation Mine",
+	  "description": "Curved steel case filled with C4 and steel balls. Placed above ground on legs. Fires balls in a 60-degree arc up to 100 meters. Usually command-detonated or tripwire-activated.",
+	  "gameplay_role": "Ambush tool. Player places it facing a choke point and triggers it manually or via tripwire."
+	},
+	"SLAM": {
+	  "origin": "United States",
+	  "type": "Command-Detonated Directional Mine",
+	  "description": "Standoff Land Attack Munition. Advanced Claymore with laser rangefinder and magnetic compass for precise aiming. Command-detonated via remote control.",
+	  "gameplay_role": "Precision ambush. Allows player to set up an ambush and trigger it when target is in optimal kill zone."
+	},
+	"POM-Z": {
+	  "origin": "Soviet Union/Russia",
+	  "type": "Bounding Fragmentation Mine",
+	  "description": "Stake-mounted mine triggered by tripwire. Launches main body into air (1-2 meters) before exploding, spreading shrapnel at chest/head height for maximum lethality.",
+	  "gameplay_role": "Tripwire-based area denial. Very deadly if player doesn't spot the thin wire."
+	},
+	"APERS_Mine": {
+	  "origin": "Generic/NATO",
+	  "type": "Pressure-activated Anti-Personnel Mine",
+	  "description": "Small, circular plastic or metal mine buried just below surface. Detonates when stepped on, causing severe damage to legs and nearby personnel.",
+	  "gameplay_role": "Basic infantry mine. Hidden threat that punishes careless movement."
+	},
+	"APERS_Tripwire": {
+	  "origin": "Generic/NATO",
+	  "type": "Tripwire-activated Directional Mine",
+	  "description": "Classic Claymore-style setup placed above ground. Connected to a thin tripwire. Fires steel balls in a 60-degree arc when wire is broken.",
+	  "gameplay_role": "Defending choke points, doorways, or forest paths without requiring manual detonation."
+	}
+  },
+  "explosives": {
+	"Demo_Charge": {
+	  "origin": "United States",
+	  "type": "Manual Placement Demolition Charge",
+	  "description": "Standard 1.25 lb block of C4 plastic explosive. Malleable and can be stuck to walls, vehicles, or doors. Used for breaching or destroying static objects.",
+	  "gameplay_role": "Precise demolition. Detonated remotely via detonator item or key press. Ideal for opening locked doors."
+	},
+	"Satchel_Charge": {
+	  "origin": "United States",
+	  "type": "Heavy Manual Demolition Charge",
+	  "description": "Canvas bag containing multiple blocks of C4 or TNT (5-10 lbs). Significantly more powerful than a single Demo Charge. Used for destroying heavy structures or bridges.",
+	  "gameplay_role": "Heavy destruction. Massive blast radius. Dangerous to user if not behind cover. Remote detonation."
+	}
+  }
+}

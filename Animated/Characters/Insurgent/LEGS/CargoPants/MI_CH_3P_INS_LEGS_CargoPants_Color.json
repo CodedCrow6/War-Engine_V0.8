@@ -1,0 +1,87 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/CargoPants/Textures/T_CH_3P_INS_LEGS_CargoPants_BC.T_CH_3P_INS_LEGS_CargoPants_BC",
+    "T_CH_3P_INS_LEGS_CargoPants_BC": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/CargoPants/Textures/T_CH_3P_INS_LEGS_CargoPants_BC.T_CH_3P_INS_LEGS_CargoPants_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/CargoPants/Textures/T_CH_3P_INS_LEGS_CargoPants_M.T_CH_3P_INS_LEGS_CargoPants_M",
+    "T_CH_3P_INS_LEGS_CargoPants_M": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/CargoPants/Textures/T_CH_3P_INS_LEGS_CargoPants_M.T_CH_3P_INS_LEGS_CargoPants_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/CargoPants/Textures/T_CH_3P_INS_LEGS_CargoPants_N.T_CH_3P_INS_LEGS_CargoPants_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/CargoPants/Textures/T_CH_3P_INS_LEGS_CargoPants_N.T_CH_3P_INS_LEGS_CargoPants_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/CargoPants/Textures/T_CH_3P_INS_LEGS_CargoPants_MK.T_CH_3P_INS_LEGS_CargoPants_MK",
+    "T_CH_3P_INS_LEGS_CargoPants_MK": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/CargoPants/Textures/T_CH_3P_INS_LEGS_CargoPants_MK.T_CH_3P_INS_LEGS_CargoPants_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "UniformColor": {
+        "R": 0.023716,
+        "G": 0.022239,
+        "B": 0.052083,
+        "A": 0.0,
+        "Hex": "2A2940"
+      },
+      "Dirt Color": {
+        "R": 0.026042,
+        "G": 0.021934,
+        "B": 0.018999,
+        "A": 1.0,
+        "Hex": "2C2825"
+      },
+      "Colour Maskless": {
+        "R": 0.4,
+        "G": 0.25,
+        "B": 0.2,
+        "A": 1.0,
+        "Hex": "AA897C"
+      },
+      "Layer One Colour": {
+        "R": 0.09375,
+        "G": 0.09375,
+        "B": 0.09375,
+        "A": 0.0,
+        "Hex": "565656"
+      },
+      "Layer Two Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer Three Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.790476,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

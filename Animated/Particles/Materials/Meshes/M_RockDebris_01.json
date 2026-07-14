@@ -1,0 +1,60 @@
+{
+  "Textures": {
+    "T_RockDebris_BC": "Insurgency/Content/Animated/Particles/Textures/Meshes/T_RockDebris_BC.T_RockDebris_BC",
+    "T_RockDebris_01_N": "Insurgency/Content/Animated/Particles/Textures/Meshes/T_RockDebris_01_N.T_RockDebris_01_N",
+    "PM_Normals": "Insurgency/Content/Animated/Particles/Textures/Meshes/T_RockDebris_01_N.T_RockDebris_01_N"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {},
+    "Switches": {},
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'Concrete'",
+        "ObjectPath": "Insurgency/Content/Environment/Surfaces/Concrete.0"
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "None",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "None",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B6B8BD10-4B605696-D7B35EBF-0FD4556F"
+    },
+    "HasTopDiffuse": false,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

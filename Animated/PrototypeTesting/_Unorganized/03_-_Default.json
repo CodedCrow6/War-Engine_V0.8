@@ -1,0 +1,29 @@
+{
+  "Textures": {},
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Param": {
+        "R": 0.0,
+        "G": 0.07058824,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "004BFF"
+      }
+    },
+    "Scalars": {},
+    "Switches": {},
+    "Properties": {
+      "bUsedWithSkeletalMesh": true,
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "15F93515-4CA23321-7087A3B4-9C534D4A"
+    },
+    "HasTopDiffuse": false,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": true
+  }
+}

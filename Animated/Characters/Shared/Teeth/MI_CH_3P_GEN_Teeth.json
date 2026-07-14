@@ -1,0 +1,36 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Shared/Teeth/Textures/T_CH_SHAR_Teeth_A.T_CH_SHAR_Teeth_A",
+    "Albedo": "Insurgency/Content/Animated/Characters/Shared/Teeth/Textures/T_CH_SHAR_Teeth_A.T_CH_SHAR_Teeth_A",
+    "Masks": "Insurgency/Content/Animated/Characters/Shared/Teeth/Textures/T_CH_SHAR_Teeth_M.T_CH_SHAR_Teeth_M",
+    "T_CH_SHAR_Teeth_M": "Insurgency/Content/Animated/Characters/Shared/Teeth/Textures/T_CH_SHAR_Teeth_M.T_CH_SHAR_Teeth_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Shared/Teeth/Textures/T_CH_SHAR_Teeth_N.T_CH_SHAR_Teeth_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Shared/Teeth/Textures/T_CH_SHAR_Teeth_N.T_CH_SHAR_Teeth_N"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 5,
+    "Colors": {},
+    "Scalars": {
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'Flesh'",
+        "ObjectPath": "Insurgency/Content/Environment/Surfaces/Flesh.0"
+      },
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_SubsurfaceProfile",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

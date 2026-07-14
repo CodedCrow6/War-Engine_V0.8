@@ -1,0 +1,44 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Environment/Decals/Impacts/glass/Textures/T_Glass_Shot_01_BC.T_Glass_Shot_01_BC",
+    "Albedo": "Insurgency/Content/Environment/Decals/Impacts/glass/Textures/T_Glass_Shot_01_BC.T_Glass_Shot_01_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/TestMask.TestMask",
+    "TestMask": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Glasses/Textures/TestMask.TestMask",
+    "PM_Normals": "Engine/Content/EngineMaterials/FlatNormal.FlatNormal",
+    "Normal": "Engine/Content/EngineMaterials/FlatNormal.FlatNormal"
+  },
+  "Parameters": {
+    "BlendMode": 5,
+    "ShadingModel": 0,
+    "Colors": {
+      "Colour Maskless": {
+        "R": 0.8,
+        "G": 1.0,
+        "B": 0.8,
+        "A": 1.0,
+        "Hex": "E8FFE8"
+      }
+    },
+    "Scalars": {
+      "Reflective Mix": 0.314,
+      "Thickness": 0.2,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Glass": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_AlphaComposite",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

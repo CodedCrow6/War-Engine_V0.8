@@ -1,0 +1,78 @@
+{
+  "Textures": {
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/HAND/1_14/Rebel_Gloves/Textures/T_CH_3P_INS_HAND_Rebel_M.T_CH_3P_INS_HAND_Rebel_M",
+    "T_CH_3P_INS_HAND_Rebel_M": "Insurgency/Content/Animated/Characters/Insurgent/HAND/1_14/Rebel_Gloves/Textures/T_CH_3P_INS_HAND_Rebel_M.T_CH_3P_INS_HAND_Rebel_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HAND/1_14/Rebel_Gloves/Textures/T_CH_3P_INS_HAND_Rebel_N.T_CH_3P_INS_HAND_Rebel_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HAND/1_14/Rebel_Gloves/Textures/T_CH_3P_INS_HAND_Rebel_N.T_CH_3P_INS_HAND_Rebel_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/HAND/1_14/Rebel_Gloves/Textures/T_CH_3P_INS_HAND_Rebel_MK.T_CH_3P_INS_HAND_Rebel_MK",
+    "T_CH_3P_INS_HAND_Rebel_MK": "Insurgency/Content/Animated/Characters/Insurgent/HAND/1_14/Rebel_Gloves/Textures/T_CH_3P_INS_HAND_Rebel_MK.T_CH_3P_INS_HAND_Rebel_MK",
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/HAND/1_14/Rebel_Gloves/Textures/T_CH_3P_INS_HAND_Rebel_BC.T_CH_3P_INS_HAND_Rebel_BC",
+    "T_CH_3P_INS_HAND_Rebel_BC": "Insurgency/Content/Animated/Characters/Insurgent/HAND/1_14/Rebel_Gloves/Textures/T_CH_3P_INS_HAND_Rebel_BC.T_CH_3P_INS_HAND_Rebel_BC"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.15,
+        "G": 0.096253,
+        "B": 0.043587,
+        "A": 1.0,
+        "Hex": "6C573B"
+      },
+      "Colour Maskless": {
+        "R": 0.806952,
+        "G": 0.64448,
+        "B": 0.47932,
+        "A": 0.0,
+        "Hex": "E8D2B8"
+      },
+      "Layer One Colour": {
+        "R": 0.39,
+        "G": 0.4,
+        "B": 0.28,
+        "A": 0.0,
+        "Hex": "A8AA90"
+      },
+      "Layer Two Colour": {
+        "R": 0.8,
+        "G": 0.466666,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "E8B600"
+      }
+    },
+    "Scalars": {
+      "Base Color Greyscale Multiplier": 4.0,
+      "Dirt Mix": 0.95,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "Roughness Multiplier": 0.8,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "UseUniformColor": false,
+      "MaskWeaponInScope": false,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Masked",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

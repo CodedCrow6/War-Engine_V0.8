@@ -1,0 +1,88 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_13/SeasonedFighter/Texture/T_CH_1P_INS_TORSO_Seasoned_Fighter_BC.T_CH_1P_INS_TORSO_Seasoned_Fighter_BC",
+    "T_CH_1P_INS_TORSO_Seasoned_Fighter_BC": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_13/SeasonedFighter/Texture/T_CH_1P_INS_TORSO_Seasoned_Fighter_BC.T_CH_1P_INS_TORSO_Seasoned_Fighter_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_13/SeasonedFighter/Texture/T_CH_1P_INS_TORSO_Seasoned_Fighter_M.T_CH_1P_INS_TORSO_Seasoned_Fighter_M",
+    "T_CH_1P_INS_TORSO_Seasoned_Fighter_M": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_13/SeasonedFighter/Texture/T_CH_1P_INS_TORSO_Seasoned_Fighter_M.T_CH_1P_INS_TORSO_Seasoned_Fighter_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_13/SeasonedFighter/Texture/T_CH_1P_INS_TORSO_Seasoned_Fighter_N.T_CH_1P_INS_TORSO_Seasoned_Fighter_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_13/SeasonedFighter/Texture/T_CH_1P_INS_TORSO_Seasoned_Fighter_N.T_CH_1P_INS_TORSO_Seasoned_Fighter_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_13/SeasonedFighter/Texture/T_CH_1P_INS_TORSO_Seasoned_Fighter_MK.T_CH_1P_INS_TORSO_Seasoned_Fighter_MK",
+    "T_CH_1P_INS_TORSO_Seasoned_Fighter_MK": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_13/SeasonedFighter/Texture/T_CH_1P_INS_TORSO_Seasoned_Fighter_MK.T_CH_1P_INS_TORSO_Seasoned_Fighter_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.049707,
+        "G": 0.036889,
+        "B": 0.024158,
+        "A": 1.0,
+        "Hex": "3F362B"
+      },
+      "Colour Maskless": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "FFFFFF"
+      },
+      "Layer One Colour": {
+        "R": 0.502887,
+        "G": 0.14996,
+        "B": 0.14996,
+        "A": 0.0,
+        "Hex": "BC6C6C"
+      },
+      "Layer Two Colour": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      },
+      "Layer Three Colour": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      },
+      "Layer Four Colour": {
+        "R": 0.502887,
+        "G": 0.14996,
+        "B": 0.14996,
+        "A": 0.0,
+        "Hex": "BC6C6C"
+      }
+    },
+    "Scalars": {
+      "Dirt Amount": 95.0,
+      "Dirt Mix": 1.0,
+      "Maskless UV Scale": 1.0,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.8,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Four Layer Mask": false
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

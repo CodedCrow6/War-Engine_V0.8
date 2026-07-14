@@ -1,0 +1,68 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/HAND/WarlordGloves/Textures/T_CH_3P_INS_WarlordGloves_BC.T_CH_3P_INS_WarlordGloves_BC",
+    "T_CH_3P_INS_WarlordGloves_BC": "Insurgency/Content/Animated/Characters/Insurgent/HAND/WarlordGloves/Textures/T_CH_3P_INS_WarlordGloves_BC.T_CH_3P_INS_WarlordGloves_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/HAND/WarlordGloves/Textures/T_CH_3P_INS_WarlordGloves_M.T_CH_3P_INS_WarlordGloves_M",
+    "T_CH_3P_INS_WarlordGloves_M": "Insurgency/Content/Animated/Characters/Insurgent/HAND/WarlordGloves/Textures/T_CH_3P_INS_WarlordGloves_M.T_CH_3P_INS_WarlordGloves_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HAND/WarlordGloves/Textures/T_CH_3P_INS_WarlordGloves_N.T_CH_3P_INS_WarlordGloves_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HAND/WarlordGloves/Textures/T_CH_3P_INS_WarlordGloves_N.T_CH_3P_INS_WarlordGloves_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/HAND/WarlordGloves/Textures/T_CH_3P_INS_WarlordGloves_MK.T_CH_3P_INS_WarlordGloves_MK",
+    "T_CH_3P_INS_WarlordGloves_MK": "Insurgency/Content/Animated/Characters/Insurgent/HAND/WarlordGloves/Textures/T_CH_3P_INS_WarlordGloves_MK.T_CH_3P_INS_WarlordGloves_MK"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.198069,
+        "G": 0.198069,
+        "B": 0.198069,
+        "A": 1.0,
+        "Hex": "7B7B7B"
+      },
+      "Colour Maskless": {
+        "R": 0.05,
+        "G": 0.05,
+        "B": 0.05,
+        "A": 0.0,
+        "Hex": "3F3F3F"
+      },
+      "Layer One Colour": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.7,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "Roughness Multiplier": 1.3,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseUniformColor": false,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "MaskWeaponInScope": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Masked",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

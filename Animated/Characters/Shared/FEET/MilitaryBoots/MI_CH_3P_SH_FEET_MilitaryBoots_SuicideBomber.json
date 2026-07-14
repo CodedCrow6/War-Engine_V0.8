@@ -1,0 +1,74 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Shared/FEET/MilitaryBoots/Textures/T_CH_3P_SH_FEET_MilitaryBoots_BC.T_CH_3P_SH_FEET_MilitaryBoots_BC",
+    "T_CH_3P_SH_FEET_MilitaryBoots_BC": "Insurgency/Content/Animated/Characters/Shared/FEET/MilitaryBoots/Textures/T_CH_3P_SH_FEET_MilitaryBoots_BC.T_CH_3P_SH_FEET_MilitaryBoots_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Shared/FEET/MilitaryBoots/Textures/T_CH_3P_SH_FEET_MilitaryBoots_M.T_CH_3P_SH_FEET_MilitaryBoots_M",
+    "T_CH_3P_SH_FEET_MilitaryBoots_M": "Insurgency/Content/Animated/Characters/Shared/FEET/MilitaryBoots/Textures/T_CH_3P_SH_FEET_MilitaryBoots_M.T_CH_3P_SH_FEET_MilitaryBoots_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Shared/FEET/MilitaryBoots/Textures/T_CH_3P_SH_FEET_MilitaryBoots_N.T_CH_3P_SH_FEET_MilitaryBoots_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Shared/FEET/MilitaryBoots/Textures/T_CH_3P_SH_FEET_MilitaryBoots_N.T_CH_3P_SH_FEET_MilitaryBoots_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Shared/FEET/MilitaryBoots/Textures/T_CH_3P_SH_FEET_MilitaryBoots_MK.T_CH_3P_SH_FEET_MilitaryBoots_MK",
+    "T_CH_3P_SH_FEET_MilitaryBoots_MK": "Insurgency/Content/Animated/Characters/Shared/FEET/MilitaryBoots/Textures/T_CH_3P_SH_FEET_MilitaryBoots_MK.T_CH_3P_SH_FEET_MilitaryBoots_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "UniformColor": {
+        "R": 0.026042,
+        "G": 0.024469,
+        "B": 0.014242,
+        "A": 0.0,
+        "Hex": "2C2B1F"
+      },
+      "Dirt Color": {
+        "R": 0.020833,
+        "G": 0.017924,
+        "B": 0.014106,
+        "A": 1.0,
+        "Hex": "27241F"
+      },
+      "Colour Maskless": {
+        "R": 0.02,
+        "G": 0.02,
+        "B": 0.02,
+        "A": 1.0,
+        "Hex": "262626"
+      },
+      "Layer Three Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.819048,
+      "Dirt Roughness": 0.828571,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.8,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

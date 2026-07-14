@@ -1,0 +1,100 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/JuggernautTop/Textures/T_CH_INS_TORSO_Juggernaut_BC_.T_CH_INS_TORSO_Juggernaut_BC_",
+    "T_CH_INS_TORSO_Juggernaut_BC_": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/JuggernautTop/Textures/T_CH_INS_TORSO_Juggernaut_BC_.T_CH_INS_TORSO_Juggernaut_BC_",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/JuggernautTop/Textures/T_CH_INS_TORSO_Juggernaut_M.T_CH_INS_TORSO_Juggernaut_M",
+    "T_CH_INS_TORSO_Juggernaut_M": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/JuggernautTop/Textures/T_CH_INS_TORSO_Juggernaut_M.T_CH_INS_TORSO_Juggernaut_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/JuggernautTop/Textures/T_CH_INS_TORSO_Juggernaut_N.T_CH_INS_TORSO_Juggernaut_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/JuggernautTop/Textures/T_CH_INS_TORSO_Juggernaut_N.T_CH_INS_TORSO_Juggernaut_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/GrayManPants/Textures/T_CH_INS_LEGS_Grayman_MK.T_CH_INS_LEGS_Grayman_MK",
+    "T_CH_INS_LEGS_Grayman_MK": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/GrayManPants/Textures/T_CH_INS_LEGS_Grayman_MK.T_CH_INS_LEGS_Grayman_MK",
+    "Layer One Pattern": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/T_CH_3P_INS_CAMO_I17.T_CH_3P_INS_CAMO_I17",
+    "T_CH_3P_INS_CAMO_I17": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/T_CH_3P_INS_CAMO_I17.T_CH_3P_INS_CAMO_I17"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "UniformColor": {
+        "R": 0.023716,
+        "G": 0.022239,
+        "B": 0.052083,
+        "A": 0.0,
+        "Hex": "2A2940"
+      },
+      "Dirt Color": {
+        "R": 0.03,
+        "G": 0.0225,
+        "B": 0.015,
+        "A": 1.0,
+        "Hex": "302920"
+      },
+      "Blood Color": {
+        "R": 0.07,
+        "G": 0.000606,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "4B0200"
+      },
+      "Colour Maskless": {
+        "R": 0.6,
+        "G": 0.6,
+        "B": 0.6,
+        "A": 1.0,
+        "Hex": "CCCCCC"
+      },
+      "Layer One Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer Two Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer Three Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      }
+    },
+    "Scalars": {
+      "Base Color Greyscale Multiplier": 1.0,
+      "Dirt Amount": 100.0,
+      "Dirt Mix": 0.3,
+      "Blood Mix": 0.0,
+      "Blood Roughness": 0.5,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "Roughness Multiplier": 1.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "Use Custom Blood": true,
+      "Use Maskless": true,
+      "Use Two Layer Mask": false,
+      "Use Three Layer Mask": false
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

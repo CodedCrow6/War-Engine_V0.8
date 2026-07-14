@@ -1,0 +1,33 @@
+{
+  "Textures": {},
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 9,
+    "Colors": {
+      "Eye Iris Color": {
+        "R": 0.33,
+        "G": 0.4,
+        "B": 0.5,
+        "A": 0.0,
+        "Hex": "9CAABC"
+      }
+    },
+    "Scalars": {
+      "DepthScale": 1.2,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "ShadingModel": "MSM_Eye",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": false,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": true
+  }
+}

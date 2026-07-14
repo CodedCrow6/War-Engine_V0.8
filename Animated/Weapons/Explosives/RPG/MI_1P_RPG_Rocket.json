@@ -1,0 +1,38 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Weapons/Explosives/RPG/Textures/T_1P_RPG_Rocket_A.T_1P_RPG_Rocket_A",
+    "Albedo": "Insurgency/Content/Animated/Weapons/Explosives/RPG/Textures/T_1P_RPG_Rocket_A.T_1P_RPG_Rocket_A",
+    "PM_Normals": "Insurgency/Content/Animated/Weapons/Explosives/RPG/Textures/T_1P_RPG_Rocket_N.T_1P_RPG_Rocket_N",
+    "Normal": "Insurgency/Content/Animated/Weapons/Explosives/RPG/Textures/T_1P_RPG_Rocket_N.T_1P_RPG_Rocket_N",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Weapons/Explosives/RPG/Textures/T_1P_RPG_Rocket_M.T_1P_RPG_Rocket_M",
+    "T_1P_RPG_Rocket_M": "Insurgency/Content/Animated/Weapons/Explosives/RPG/Textures/T_1P_RPG_Rocket_M.T_1P_RPG_Rocket_M"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "Metalness Input": 0.75,
+      "Roughness Input": 0.4,
+      "Distance Bias": -10.0,
+      "Distance Normalize": 156.31361,
+      "Push Max": -123.84539,
+      "Push Min": 1.816263,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "DitheredLODTransition": true,
+        "BlendMode": "BLEND_Masked",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

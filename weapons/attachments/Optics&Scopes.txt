@@ -1,0 +1,77 @@
+Optics & Scopes
+ACOG (Advanced Combat Optical Gunsight)
+	Origin: United States (Trijicon)
+	Type: Fixed Power Magnified Sight (usually 4x)
+	Description: A rugged, prism-based scope widely used by NATO forces. It features a illuminated reticle (often red or green) that does not require batteries. It provides a clear picture at medium ranges but has a narrow field of view compared to iron sights.
+
+AN/PEQ-2 / PEQ-15 (Laser Designator)
+	Origin: United States
+	Type: Laser Aim Module / IR Illuminator
+	Description: Not a scope, but an attachment mounted on the side or top of a weapon. It projects a visible laser (for day use) and an infrared laser (for night vision goggles). It allows for precise aiming without looking through a scope.
+
+EXPS (EOTech XPS Holographic Sight)
+	Origin: United States (EOTech)
+	Type: Holographic Weapon Sight (1x)
+	Description: A boxy, non-magnified sight that projects a holographic reticle onto a glass lens. It offers a wide field of view and fast target acquisition. The reticle is typically a 68 MOA ring with a 1 MOA dot.
+
+HMR (Hamr Point Scope)
+	Origin: United States (Trijicon)
+	Type: Hybrid Magnified Optic (1x/4x)
+	Description: A versatile optic that combines a red dot sight for close quarters with a 4x magnifier for longer ranges. The user can switch between the two modes instantly.
+
+Kobra (EK-1 Kobra)
+	Origin: Soviet Union/Russia
+	Type: Reflex Sight (1x)
+	Description: A classic Russian open reflex sight often seen on AK-series rifles. It uses a simple red dot or chevron reticle projected onto a curved lens. It is durable and allows for quick aiming.
+
+Leupold (Mark 4 / LRT)
+	Origin: United States
+	Type: Variable Power Sniper Scope (e.g., 3.5-10x or 4.5-14x)
+	Description: A high-quality, variable-zoom rifle scope used by snipers and designated marksmen. It features adjustable turrets for windage and elevation and often includes a mil-dot reticle for range estimation.
+
+Micro (Aimpoint Micro T-1/T-2)
+	Origin: Sweden
+	Type: Miniature Red Dot Sight (1x)
+	Description: A very small, lightweight red dot sight often used on pistols, SMGs, or as a backup sight on rifles. It has a low profile and is highly durable.
+
+MRO (Multi-Role Optic)
+	Origin: United States (Trijicon)
+	Type: Enclosed Red Dot Sight (1x)
+	Description: Similar to the RMR but with a larger lens and enclosed emitter design. It is designed to be rugged and resistant to debris. The large lens makes it easier to find the dot quickly.
+
+OZ5 (PSO-1 Style)
+	Origin: Soviet Union/Russia
+	Type: Fixed Power Sniper Scope (4x)
+	Description: The standard optic for the SVD Dragunov sniper rifle. It features a distinctive illuminated reticle with range-finding stadia lines. It is rugged and effective for medium-to-long range engagements.
+
+POSP (Russian Reflex/Iron Sight)
+	Origin: Soviet Union/Russia
+	Type: Open Reflex Sight (1x)
+	Description: A generic term often used for various Russian open sights, similar to the Kobra but sometimes simpler. It projects a red dot onto a lens.
+	Gameplay Role: Basic close-quarters aiming for Eastern-bloc weapons.
+
+PRO (Aimpoint PRO)
+	Origin: Sweden
+	Type: Professional Red Dot Sight (1x)
+	Description: A mid-tier red dot sight designed for law enforcement and military use. It features a large lens and a robust housing. It is known for its reliability and clear glass.
+	
+PU (Sniper Universal)
+	Origin: Soviet Union/Russia
+	Type: Fixed Power Sniper Scope (3.5x or 4x)
+	Description: The classic scope used on the Mosin-Nagant sniper rifle during WWII. It is a simple, rugged tube scope with a basic crosshair or post reticle.
+	
+RMR (Reflex Miniature Red Dot)
+	Origin: United States (Trijicon)
+	Type: Miniature Red Dot Sight (1x)
+	Description: A tiny, battery-powered red dot sight commonly mounted on pistols. It has a small footprint and is designed for rapid target acquisition at close range.
+	
+SRO (Special Purpose Reflex Optic)
+	Origin: United States (Trijicon)
+	Type: Enclosed Red Dot Sight (1x)
+	Description: Designed specifically for special operations forces. It has a unique shape that allows for a wide field of view and is compatible with night vision devices.
+	
+Vudu (Steiner P4Xi / Vudu)
+	Origin: Germany/USA (Steiner)
+	Type: Variable Power Precision Scope (e.g., 1-6x or 5-25x)
+	Description: A high-end tactical scope used by precision shooters. It features excellent glass clarity, illuminated reticles, and precise adjustment turrets.
+	

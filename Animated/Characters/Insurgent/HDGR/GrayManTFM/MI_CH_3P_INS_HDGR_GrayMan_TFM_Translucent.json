@@ -1,0 +1,50 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/GrayManTFM/Textures/T_CH_INS_HDGR_GrayMan_BC.T_CH_INS_HDGR_GrayMan_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/GrayManTFM/Textures/T_CH_INS_HDGR_GrayMan_BC.T_CH_INS_HDGR_GrayMan_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/GrayManTFM/Textures/T_CH_INS_HDGR_GrayMan_M.T_CH_INS_HDGR_GrayMan_M",
+    "T_CH_INS_HDGR_GrayMan_M": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/GrayManTFM/Textures/T_CH_INS_HDGR_GrayMan_M.T_CH_INS_HDGR_GrayMan_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/GrayManTFM/Textures/T_CH_INS_HDGR_GrayMan_N.T_CH_INS_HDGR_GrayMan_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/GrayManTFM/Textures/T_CH_INS_HDGR_GrayMan_N.T_CH_INS_HDGR_GrayMan_N"
+  },
+  "Parameters": {
+    "BlendMode": 2,
+    "ShadingModel": 0,
+    "Colors": {
+      "Colour Maskless": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      }
+    },
+    "Scalars": {
+      "Reflective Color Boost": 1.0,
+      "Reflective Mix": 0.0,
+      "Roughness Power": 1.0,
+      "Thickness": 0.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Alpha in Albedo": true,
+      "Glass": true,
+      "Invert Metalness for Transmission": false,
+      "Enable Coating": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Translucent",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": true,
+    "IsNull": false
+  }
+}

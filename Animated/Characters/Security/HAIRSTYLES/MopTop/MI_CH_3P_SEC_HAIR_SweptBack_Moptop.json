@@ -1,0 +1,61 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/Hair_BC.Hair_BC",
+    "Diffuse": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/Hair_BC.Hair_BC",
+    "Alpha": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/INS_HAIR_KurdMale02_Alpha.INS_HAIR_KurdMale02_Alpha",
+    "INS_HAIR_KurdMale02_Alpha": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/INS_HAIR_KurdMale02_Alpha.INS_HAIR_KurdMale02_Alpha",
+    "Depth": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/Hair_Depth.Hair_Depth",
+    "Hair_Depth": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/Hair_Depth.Hair_Depth",
+    "Root": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/Hair_Roots.Hair_Roots",
+    "Hair_Roots": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/Hair_Roots.Hair_Roots",
+    "Unique_Hair_Value": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/Hair_ID2.Hair_ID2",
+    "Hair_ID2": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/MopTop/Textures/Hair_ID2.Hair_ID2"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 7,
+    "Colors": {
+      "RootColor": {
+        "R": 0.109804,
+        "G": 0.07451,
+        "B": 0.047059,
+        "A": 1.0,
+        "Hex": "5D4D3D"
+      },
+      "TipColor": {
+        "R": 0.135417,
+        "G": 0.127376,
+        "B": 0.122016,
+        "A": 1.0,
+        "Hex": "676462"
+      }
+    },
+    "Scalars": {
+      "Diffuse Boost": 0.0,
+      "Grease": 0.4,
+      "Root Occlusion": 0.96,
+      "Root Tightness": 1.0,
+      "Tip Bias": 0.98,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "UseDiffuseBaseColor": false,
+      "SubtractTipFromDepth": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_Hair",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

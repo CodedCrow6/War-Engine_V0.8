@@ -1,0 +1,151 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/LongSleeve/Textures/T_CH_3P_INS_TORSO_LongSleeveButtonDown_BC.T_CH_3P_INS_TORSO_LongSleeveButtonDown_BC",
+    "T_CH_3P_INS_TORSO_LongSleeveButtonDown_BC": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/LongSleeve/Textures/T_CH_3P_INS_TORSO_LongSleeveButtonDown_BC.T_CH_3P_INS_TORSO_LongSleeveButtonDown_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/LongSleeve/Textures/T_CH_3P_INS_TORSO_LongSleeveButtonDown_M.T_CH_3P_INS_TORSO_LongSleeveButtonDown_M",
+    "T_CH_3P_INS_TORSO_LongSleeveButtonDown_M": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/LongSleeve/Textures/T_CH_3P_INS_TORSO_LongSleeveButtonDown_M.T_CH_3P_INS_TORSO_LongSleeveButtonDown_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/LongSleeve/Textures/T_CH_3P_INS_TORSO_LongSleeveButtonDown_N.T_CH_3P_INS_TORSO_LongSleeveButtonDown_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/LongSleeve/Textures/T_CH_3P_INS_TORSO_LongSleeveButtonDown_N.T_CH_3P_INS_TORSO_LongSleeveButtonDown_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/LongSleeve/Textures/T_CH_3P_INS_TORSO_LongSleeveButtonDown_MK.T_CH_3P_INS_TORSO_LongSleeveButtonDown_MK",
+    "T_CH_3P_INS_TORSO_LongSleeveButtonDown_MK": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/LongSleeve/Textures/T_CH_3P_INS_TORSO_LongSleeveButtonDown_MK.T_CH_3P_INS_TORSO_LongSleeveButtonDown_MK",
+    "Maskless Pattern": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/Pattern_Paisley_Bruiser.Pattern_Paisley_Bruiser",
+    "Pattern_Paisley_Bruiser": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/Pattern_Paisley_Bruiser.Pattern_Paisley_Bruiser",
+    "Layer Two Pattern": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/Pattern_Paisley_Bruiser.Pattern_Paisley_Bruiser",
+    "Layer Four Pattern": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/Plaid_IH.Plaid_IH",
+    "Plaid_IH": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/Plaid_IH.Plaid_IH"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "UniformColor": {
+        "R": 0.023716,
+        "G": 0.022239,
+        "B": 0.052083,
+        "A": 0.0,
+        "Hex": "2A2940"
+      },
+      "Dirt Color": {
+        "R": 0.04,
+        "G": 0.03,
+        "B": 0.03,
+        "A": 1.0,
+        "Hex": "383030"
+      },
+      "Colour Maskless": {
+        "R": 0.819,
+        "G": 0.819,
+        "B": 0.819,
+        "A": 0.0,
+        "Hex": "EAEAEA"
+      },
+      "Maskless Pattern Colour": {
+        "R": 0.515625,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "BE0000"
+      },
+      "Maskless Pattern Base Colour": {
+        "R": 0.0,
+        "G": 0.364583,
+        "B": 0.308874,
+        "A": 0.0,
+        "Hex": "00A397"
+      },
+      "Layer One Colour": {
+        "R": 0.819,
+        "G": 0.819,
+        "B": 0.819,
+        "A": 0.0,
+        "Hex": "EAEAEA"
+      },
+      "Layer Two Colour": {
+        "R": 0.0,
+        "G": 1.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "00FF00"
+      },
+      "Layer Two Pattern Colour": {
+        "R": 0.515625,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "BE0000"
+      },
+      "Layer Two Pattern Base Colour": {
+        "R": 0.0,
+        "G": 0.364583,
+        "B": 0.308874,
+        "A": 0.0,
+        "Hex": "00A397"
+      },
+      "Layer Three Colour": {
+        "R": 1.0,
+        "G": 0.602438,
+        "B": 0.229167,
+        "A": 0.0,
+        "Hex": "FFCC84"
+      },
+      "Layer Four Colour": {
+        "R": 0.819,
+        "G": 0.819,
+        "B": 0.819,
+        "A": 0.0,
+        "Hex": "EAEAEA"
+      },
+      "Layer Four Pattern Colour": {
+        "R": 0.0625,
+        "G": 0.0625,
+        "B": 0.0625,
+        "A": 0.0,
+        "Hex": "464646"
+      },
+      "Layer Four Pattern Base Colour": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.8,
+      "Maskless UV Scale": 3.785155,
+      "Maskless UV Shift": 92.72977,
+      "Maskless UV Rotate": 0.0,
+      "Layer Two UV Scale": 3.78,
+      "Layer Two UV Shift": -216.20837,
+      "Layer Two UV Rotate": 28.941069,
+      "Layer Four UV Scale": 2.5,
+      "Layer Four UV Shift": 0.0,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use Pattern Maskless": true,
+      "Use One Layer Mask": true,
+      "Layer Two Use Pattern": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

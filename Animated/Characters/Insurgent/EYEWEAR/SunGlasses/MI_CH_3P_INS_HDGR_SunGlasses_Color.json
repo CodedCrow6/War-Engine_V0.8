@@ -1,0 +1,47 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/SunGlasses/Textures/T_CH_3P_INS_EYE_SunGlasses_BC.T_CH_3P_INS_EYE_SunGlasses_BC",
+    "T_CH_3P_INS_EYE_SunGlasses_BC": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/SunGlasses/Textures/T_CH_3P_INS_EYE_SunGlasses_BC.T_CH_3P_INS_EYE_SunGlasses_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/SunGlasses/Textures/T_CH_3P_INS_EYE_SunGlasses_M.T_CH_3P_INS_EYE_SunGlasses_M",
+    "T_CH_3P_INS_EYE_SunGlasses_M": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/SunGlasses/Textures/T_CH_3P_INS_EYE_SunGlasses_M.T_CH_3P_INS_EYE_SunGlasses_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/SunGlasses/Textures/T_CH_3P_INS_EYE_SunGlasses_N.T_CH_3P_INS_EYE_SunGlasses_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/SunGlasses/Textures/T_CH_3P_INS_EYE_SunGlasses_N.T_CH_3P_INS_EYE_SunGlasses_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/SunGlasses/Textures/T_CH_3P_INS_EYE_SunGlasses_MK.T_CH_3P_INS_EYE_SunGlasses_MK",
+    "T_CH_3P_INS_EYE_SunGlasses_MK": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/SunGlasses/Textures/T_CH_3P_INS_EYE_SunGlasses_MK.T_CH_3P_INS_EYE_SunGlasses_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Layer One Colour": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "FF0000"
+      }
+    },
+    "Scalars": {
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use One Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

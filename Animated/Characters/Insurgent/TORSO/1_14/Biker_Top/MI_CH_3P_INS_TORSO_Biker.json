@@ -1,0 +1,82 @@
+{
+  "Textures": {
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_14/Biker_Top/Textures/T_CH_3P_INS_TORSO_Biker_M.T_CH_3P_INS_TORSO_Biker_M",
+    "T_CH_3P_INS_TORSO_Biker_M": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_14/Biker_Top/Textures/T_CH_3P_INS_TORSO_Biker_M.T_CH_3P_INS_TORSO_Biker_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_14/Biker_Top/Textures/T_CH_3P_INS_TORSO_Biker_N.T_CH_3P_INS_TORSO_Biker_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_14/Biker_Top/Textures/T_CH_3P_INS_TORSO_Biker_N.T_CH_3P_INS_TORSO_Biker_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_14/Biker_Top/Textures/T_CH_3P_INS_TORSO_Biker_MK.T_CH_3P_INS_TORSO_Biker_MK",
+    "T_CH_3P_INS_TORSO_Biker_MK": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_14/Biker_Top/Textures/T_CH_3P_INS_TORSO_Biker_MK.T_CH_3P_INS_TORSO_Biker_MK",
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_14/Biker_Top/Textures/T_CH_3P_INS_TORSO_Biker_BC.T_CH_3P_INS_TORSO_Biker_BC",
+    "T_CH_3P_INS_TORSO_Biker_BC": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_14/Biker_Top/Textures/T_CH_3P_INS_TORSO_Biker_BC.T_CH_3P_INS_TORSO_Biker_BC"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.05,
+        "G": 0.032179,
+        "B": 0.015001,
+        "A": 1.0,
+        "Hex": "3F3220"
+      },
+      "Colour Maskless": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "000000"
+      },
+      "Layer One Colour": {
+        "R": 0.03,
+        "G": 0.03,
+        "B": 0.03,
+        "A": 0.0,
+        "Hex": "303030"
+      },
+      "Layer Two Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer Three Colour": {
+        "R": 0.4,
+        "G": 0.4,
+        "B": 0.4,
+        "A": 0.0,
+        "Hex": "AAAAAA"
+      }
+    },
+    "Scalars": {
+      "Dirt Amount": 100.0,
+      "Dirt Mix": 1.0,
+      "Maskless UV Scale": 1.0,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.8,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": false
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

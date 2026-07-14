@@ -1,0 +1,39 @@
+Anti-Personnel:
+	M18 Claymore:
+		Origin:      United States
+		Type:        Directional Fragmentation Mine (Command-Detonated)
+		Description: Unlike buried mines, the Claymore is placed above ground on legs. 
+					 It has a curved steel case filled with C4 explosive and hundreds of steel balls. When detonated (usually by a soldier pressing a clacker), 
+					 it fires these balls in a 60-degree arc up to 100 meters away. The front says "FRONT TOWARD ENEMY."
+	
+	PMN-2 (The "Black Widow"):
+		Origin:      Soviet Union/Russia
+		Type:        Pressure-activated Blast Mine
+		Description: A large, black, circular plastic mine. It is one of the most common
+					 mines in the world due to its low cost and durability.
+					 It contains a large charge of TNT that explodes when stepped on, 
+					 usually resulting in the loss of a foot or lower leg. 
+					 Because it is made of plastic, it is very difficult to detect with standard metal detectors.
+
+Anti-Tank:
+	M15:
+		Origin:      United States
+		Type:        Pressure-activated Anti-Tank Mine
+		Description: A large, circular steel mine. Similar to the TM-62, it is designed to be buried under roads or trails where vehicles are expected to pass.
+					 It is purely pressure-activated and cannot be triggered by people walking over it.
+	
+	TM-62M:
+		Origin:      Soviet Union/Russia
+		Type:        Pressure-activated Anti-Tank Mine
+		Description: A large, circular, olive-drab metal or plastic mine. It requires significant pressure (usually from a vehicle tire or track) to detonate.
+					 It contains a massive amount of explosives (often 7–9 kg of TNT) designed to break tracks or blow out the bottom of a light vehicle.
+					 Gameplay Role: Vehicle trap. Useless against infantry (too much pressure required), but devastating to jeeps, APCs, or light tanks.
+
+Smart Mines:
+	M93 Hornet:
+		Origin:      United States
+		Type:        Wide Area Munition (Self-Destructing)
+		Description: This is not a single mine but a dispenser that scatters dozens of small,
+					 self-deploying mines. Each mini-mine has acoustic and seismic sensors to detect vehicles.
+					 If a target isn't detected within a set time (e.g., 4 hours),
+		             the mine self-destructs to prevent long-term civilian casualties.

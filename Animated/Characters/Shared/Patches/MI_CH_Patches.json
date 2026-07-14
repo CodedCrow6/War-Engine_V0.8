@@ -1,0 +1,34 @@
+{
+  "Textures": {
+    "Base Color": "Insurgency/Content/Animated/Characters/Shared/Patches/Round/Textures/T_INS_PATCH_RoundAtlas_BC.T_INS_PATCH_RoundAtlas_BC",
+    "T_INS_PATCH_RoundAtlas_BC": "Insurgency/Content/Animated/Characters/Shared/Patches/Round/Textures/T_INS_PATCH_RoundAtlas_BC.T_INS_PATCH_RoundAtlas_BC",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Shared/Patches/Round/Textures/T_INS_PATCH_RoundAtlas_N.T_INS_PATCH_RoundAtlas_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Shared/Patches/Round/Textures/T_INS_PATCH_RoundAtlas_N.T_INS_PATCH_RoundAtlas_N",
+    "Roughness": "Insurgency/Content/Animated/Characters/Shared/Patches/Round/Textures/T_INS_PATCH_RoundAtlas_Roughness.T_INS_PATCH_RoundAtlas_Roughness",
+    "T_INS_PATCH_RoundAtlas_Roughness": "Insurgency/Content/Animated/Characters/Shared/Patches/Round/Textures/T_INS_PATCH_RoundAtlas_Roughness.T_INS_PATCH_RoundAtlas_Roughness"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "Roughness Multiplier": 1.0,
+      "Grid Size": 3.0,
+      "Column Number": 1.0,
+      "Row Number": 1.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

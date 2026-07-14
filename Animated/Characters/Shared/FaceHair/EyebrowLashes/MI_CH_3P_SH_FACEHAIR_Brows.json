@@ -1,0 +1,46 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Shared/FaceHair/EyebrowLashes/Textures/T_CH_3P_SEC_HEAD_EyebrowsLashes_BC.T_CH_3P_SEC_HEAD_EyebrowsLashes_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Shared/FaceHair/EyebrowLashes/Textures/T_CH_3P_SEC_HEAD_EyebrowsLashes_BC.T_CH_3P_SEC_HEAD_EyebrowsLashes_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Shared/FaceHair/EyebrowLashes/Textures/T_CH_3P_SEC_HEAD_EyebrowsLashes_M.T_CH_3P_SEC_HEAD_EyebrowsLashes_M",
+    "T_CH_3P_SEC_HEAD_EyebrowsLashes_M": "Insurgency/Content/Animated/Characters/Shared/FaceHair/EyebrowLashes/Textures/T_CH_3P_SEC_HEAD_EyebrowsLashes_M.T_CH_3P_SEC_HEAD_EyebrowsLashes_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Shared/FaceHair/EyebrowLashes/Textures/T_CH_3P_SEC_HEAD_EyebrowsLashes_N.T_CH_3P_SEC_HEAD_EyebrowsLashes_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Shared/FaceHair/EyebrowLashes/Textures/T_CH_3P_SEC_HEAD_EyebrowsLashes_N.T_CH_3P_SEC_HEAD_EyebrowsLashes_N"
+  },
+  "Parameters": {
+    "BlendMode": 2,
+    "ShadingModel": 0,
+    "Colors": {
+      "RootColor": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "000000"
+      }
+    },
+    "Scalars": {
+      "OpacityMax": 1.0,
+      "OpacityMin": 0.0,
+      "RoughnessMax": 0.847619,
+      "RoughnessMin": 0.771429,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true,
+        "BlendMode": "BLEND_Translucent",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": true,
+    "IsNull": false
+  }
+}

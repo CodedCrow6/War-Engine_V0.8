@@ -1,0 +1,44 @@
+{
+	"time": {
+		"hour": 14,
+		"minute": 30,
+		"second": 0,
+		"day": 21,
+		"month": 6,
+		"year": 2026,
+		"day_of_week": "Sunday",
+		"total_played_seconds": 7200
+	},
+	"weather": {
+		"type": "partly_cloudy",
+		"intensity": 0.65,
+		"temperature": 22.5,
+		"humidity": 45,
+		"wind_speed": 12.3,
+		"wind_direction": 180,
+		"precipitation": 0.0,
+		"visibility": 10000,
+		"cloud_coverage": 0.4
+	},
+	"world_state": {
+		"current_region": "alberton_johannesburg",
+		"player_position": {
+			"x": 1250.5,
+			"y": 1500.0,
+			"z": -800.3
+		},
+		"active_missions": [
+			"mission_001",
+			"mission_003"
+		],
+		"completed_missions": [
+			"mission_000",
+			"mission_002"
+		],
+		"discovered_locations": [
+			"base_alpha",
+			"outpost_bravo",
+			"civilian_town_01"
+		]
+	}
+}

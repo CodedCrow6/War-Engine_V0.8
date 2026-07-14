@@ -1,0 +1,59 @@
+{
+  "Textures": {
+    "Hair Mask": "Insurgency/Content/Animated/Characters/Shared/FaceHair/HairMask/T_CH_3P_GEN_HairMask.T_CH_3P_GEN_HairMask",
+    "PM_SpecularMasks": "Insurgency/Content/Animated/Characters/Shared/FaceHair/HairMask/T_CH_3P_GEN_HairMask.T_CH_3P_GEN_HairMask",
+    "T_CH_3P_GEN_HairMask": "Insurgency/Content/Animated/Characters/Shared/FaceHair/HairMask/T_CH_3P_GEN_HairMask.T_CH_3P_GEN_HairMask",
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Security/HEAD/Arab/Arab06_ML/Texture/T_CH_3P_SEC_HEAD_ArabMale06_BC.T_CH_3P_SEC_HEAD_ArabMale06_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Security/HEAD/Arab/Arab06_ML/Texture/T_CH_3P_SEC_HEAD_ArabMale06_BC.T_CH_3P_SEC_HEAD_ArabMale06_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Security/HEAD/Arab/Arab06_ML/Texture/T_CH_3P_SEC_HEAD_ArabMale06_M.T_CH_3P_SEC_HEAD_ArabMale06_M",
+    "T_CH_3P_SEC_HEAD_ArabMale06_M": "Insurgency/Content/Animated/Characters/Security/HEAD/Arab/Arab06_ML/Texture/T_CH_3P_SEC_HEAD_ArabMale06_M.T_CH_3P_SEC_HEAD_ArabMale06_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Security/HEAD/Arab/Arab06_ML/Texture/T_CH_3P_SEC_HEAD_ArabMale06_N.T_CH_3P_SEC_HEAD_ArabMale06_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Security/HEAD/Arab/Arab06_ML/Texture/T_CH_3P_SEC_HEAD_ArabMale06_N.T_CH_3P_SEC_HEAD_ArabMale06_N"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 5,
+    "Colors": {
+      "RootColor": {
+        "R": 0.010417,
+        "G": 0.005771,
+        "B": 0.001332,
+        "A": 1.0,
+        "Hex": "1A1104"
+      },
+      "Skin Tint": {
+        "R": 0.479167,
+        "G": 0.393477,
+        "B": 0.244522,
+        "A": 1.0,
+        "Hex": "B8A988"
+      }
+    },
+    "Scalars": {
+      "Hair Alpha": 0.0,
+      "Goatee Alpha": 0.0,
+      "Beard Alpha": 0.0,
+      "Mutton Chops Alpha": 0.0,
+      "RoughnessMax": 0.710826,
+      "RoughnessMin": 0.333333,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Use Hair Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_SubsurfaceProfile",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

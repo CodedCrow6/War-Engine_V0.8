@@ -1,0 +1,47 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/K6/Textures/T_CH_3P_INS_HDGR_k6Helmet_BC.T_CH_3P_INS_HDGR_k6Helmet_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/K6/Textures/T_CH_3P_INS_HDGR_k6Helmet_BC.T_CH_3P_INS_HDGR_k6Helmet_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/K6/Textures/T_CH_3P_INS_HDGR_k6Helmet_M.T_CH_3P_INS_HDGR_k6Helmet_M",
+    "T_CH_3P_INS_HDGR_k6Helmet_M": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/K6/Textures/T_CH_3P_INS_HDGR_k6Helmet_M.T_CH_3P_INS_HDGR_k6Helmet_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/K6/Textures/T_CH_3P_INS_HDGR_k6Helmet_N.T_CH_3P_INS_HDGR_k6Helmet_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/K6/Textures/T_CH_3P_INS_HDGR_k6Helmet_N.T_CH_3P_INS_HDGR_k6Helmet_N"
+  },
+  "Parameters": {
+    "BlendMode": 5,
+    "ShadingModel": 0,
+    "Colors": {
+      "Colour Maskless": {
+        "R": 0.338542,
+        "G": 0.338542,
+        "B": 0.338542,
+        "A": 1.0,
+        "Hex": "9D9D9D"
+      }
+    },
+    "Scalars": {
+      "Reflective Color Boost": 2.47619,
+      "Reflective Mix": 0.0,
+      "Roughness Power": 1.797144,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Alpha in Albedo": true,
+      "Glass": true,
+      "Enable Coating": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_AlphaComposite",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

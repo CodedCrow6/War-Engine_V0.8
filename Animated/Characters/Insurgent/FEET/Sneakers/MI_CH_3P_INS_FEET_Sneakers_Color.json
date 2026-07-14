@@ -1,0 +1,90 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/FEET/Sneakers/Textures/T_CH_3P_INS_FEET_Sneakers_BC.T_CH_3P_INS_FEET_Sneakers_BC",
+    "T_CH_3P_INS_FEET_Sneakers_BC": "Insurgency/Content/Animated/Characters/Insurgent/FEET/Sneakers/Textures/T_CH_3P_INS_FEET_Sneakers_BC.T_CH_3P_INS_FEET_Sneakers_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/FEET/Sneakers/Textures/T_CH_3P_INS_CLOTHING_SHOES_Sneakers_M.T_CH_3P_INS_CLOTHING_SHOES_Sneakers_M",
+    "T_CH_3P_INS_CLOTHING_SHOES_Sneakers_M": "Insurgency/Content/Animated/Characters/Insurgent/FEET/Sneakers/Textures/T_CH_3P_INS_CLOTHING_SHOES_Sneakers_M.T_CH_3P_INS_CLOTHING_SHOES_Sneakers_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/FEET/Sneakers/Textures/T_CH_3P_INS_CLOTHING_SHOES_Sneakers_N.T_CH_3P_INS_CLOTHING_SHOES_Sneakers_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/FEET/Sneakers/Textures/T_CH_3P_INS_CLOTHING_SHOES_Sneakers_N.T_CH_3P_INS_CLOTHING_SHOES_Sneakers_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/FEET/Sneakers/Textures/T_CH_3P_INS_FEET_Sneakers_MK.T_CH_3P_INS_FEET_Sneakers_MK",
+    "T_CH_3P_INS_FEET_Sneakers_MK": "Insurgency/Content/Animated/Characters/Insurgent/FEET/Sneakers/Textures/T_CH_3P_INS_FEET_Sneakers_MK.T_CH_3P_INS_FEET_Sneakers_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "UniformColor": {
+        "R": 0.023716,
+        "G": 0.022239,
+        "B": 0.052083,
+        "A": 0.0,
+        "Hex": "2A2940"
+      },
+      "Dirt Color": {
+        "R": 0.041667,
+        "G": 0.035849,
+        "B": 0.028212,
+        "A": 1.0,
+        "Hex": "39352E"
+      },
+      "Colour Maskless": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer One Colour": {
+        "R": 0.395833,
+        "G": 0.395833,
+        "B": 0.395833,
+        "A": 1.0,
+        "Hex": "A9A9A9"
+      },
+      "Layer Two Colour": {
+        "R": 0.392687,
+        "G": 0.394189,
+        "B": 0.401042,
+        "A": 0.0,
+        "Hex": "A8A9AA"
+      },
+      "Layer Three Colour": {
+        "R": 0.322917,
+        "G": 0.322917,
+        "B": 0.322917,
+        "A": 0.0,
+        "Hex": "9A9A9A"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.485714,
+      "Dirt Roughness": 0.75,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "Roughness Multiplier": 1.6,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Dirt to Roughness": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

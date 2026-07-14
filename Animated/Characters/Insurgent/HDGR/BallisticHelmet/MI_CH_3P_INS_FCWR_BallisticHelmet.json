@@ -1,0 +1,123 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/BallisticHelmet/Textures/T_CH_3P_INS_HDGR_BallisticHelmet_BC.T_CH_3P_INS_HDGR_BallisticHelmet_BC",
+    "T_CH_3P_INS_HDGR_BallisticHelmet_BC": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/BallisticHelmet/Textures/T_CH_3P_INS_HDGR_BallisticHelmet_BC.T_CH_3P_INS_HDGR_BallisticHelmet_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/BallisticHelmet/Textures/T_CH_3P_INS_HDGR_BallisticHelmet_M.T_CH_3P_INS_HDGR_BallisticHelmet_M",
+    "T_CH_3P_INS_HDGR_BallisticHelmet_M": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/BallisticHelmet/Textures/T_CH_3P_INS_HDGR_BallisticHelmet_M.T_CH_3P_INS_HDGR_BallisticHelmet_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/BallisticHelmet/Textures/T_CH_3P_INS_HDGR_BallisticHelmet_N.T_CH_3P_INS_HDGR_BallisticHelmet_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/BallisticHelmet/Textures/T_CH_3P_INS_HDGR_BallisticHelmet_N.T_CH_3P_INS_HDGR_BallisticHelmet_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/BallisticHelmet/Textures/T_CH_3P_INS_HDGR_BallisticHelmet_MK.T_CH_3P_INS_HDGR_BallisticHelmet_MK",
+    "T_CH_3P_INS_HDGR_BallisticHelmet_MK": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/BallisticHelmet/Textures/T_CH_3P_INS_HDGR_BallisticHelmet_MK.T_CH_3P_INS_HDGR_BallisticHelmet_MK",
+    "Layer One Pattern": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/Pattern_IK.Pattern_IK",
+    "Pattern_IK": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/Pattern_IK.Pattern_IK",
+    "Layer Two Pattern": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/Pattern_IC.Pattern_IC",
+    "Pattern_IC": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/Pattern_IC.Pattern_IC"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "UniformColor": {
+        "R": 0.023716,
+        "G": 0.022239,
+        "B": 0.052083,
+        "A": 0.0,
+        "Hex": "2A2940"
+      },
+      "Colour Maskless": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer One Colour": {
+        "R": 0.34375,
+        "G": 0.34375,
+        "B": 0.34375,
+        "A": 0.0,
+        "Hex": "9F9F9F"
+      },
+      "Layer One Pattern Colour": {
+        "R": 0.572917,
+        "G": 0.572917,
+        "B": 0.572917,
+        "A": 0.0,
+        "Hex": "C8C8C8"
+      },
+      "Layer One Pattern Base Colour": {
+        "R": 0.572917,
+        "G": 0.572917,
+        "B": 0.572917,
+        "A": 0.0,
+        "Hex": "C8C8C8"
+      },
+      "Layer Two Colour": {
+        "R": 0.145833,
+        "G": 0.145833,
+        "B": 0.145833,
+        "A": 0.0,
+        "Hex": "6B6B6B"
+      },
+      "Layer Two Pattern Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer Two Pattern Base Colour": {
+        "R": 0.125,
+        "G": 0.125,
+        "B": 0.125,
+        "A": 0.0,
+        "Hex": "636363"
+      },
+      "Layer Three Colour": {
+        "R": 0.578125,
+        "G": 0.578125,
+        "B": 0.578125,
+        "A": 0.0,
+        "Hex": "C8C8C8"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.0,
+      "Blood": 0.0,
+      "Layer One UV Scale": 6.0,
+      "Layer One UV Shift": 0.0,
+      "Layer One UV Rotate": 0.0,
+      "Layer Two UV Scale": 9.0,
+      "Layer Two UV Shift": 0.0,
+      "Layer Two UV Rotate": 0.0,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Layer One Use Masking Pattern": false,
+      "Layer One Use Pattern": false,
+      "Use One Layer Mask": true,
+      "Layer Two Use Masking Pattern": true,
+      "Layer Two Use Pattern": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": false
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

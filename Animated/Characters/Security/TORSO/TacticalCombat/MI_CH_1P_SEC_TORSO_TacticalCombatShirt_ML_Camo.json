@@ -1,0 +1,80 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_BC.T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_BC",
+    "T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_BC": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_BC.T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_M.T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_M",
+    "T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_M": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_M.T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_N.T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_N.T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_MK.T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_MK",
+    "T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_MK": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_MK.T_CH_1P_SEC_TORSO_TacticalCombatShirt_ML_MK",
+    "Maskless Pattern": "Insurgency/Content/Animated/Characters/Security/Patterns/Camo/T_CH_3P_SEC_CAMO_S9.T_CH_3P_SEC_CAMO_S9",
+    "T_CH_3P_SEC_CAMO_S9": "Insurgency/Content/Animated/Characters/Security/Patterns/Camo/T_CH_3P_SEC_CAMO_S9.T_CH_3P_SEC_CAMO_S9",
+    "Layer One Pattern": "Insurgency/Content/Animated/Characters/Security/Patterns/Camo/T_CH_3P_SEC_CAMO_S9.T_CH_3P_SEC_CAMO_S9",
+    "Layer Two Pattern": "Insurgency/Content/Animated/Characters/Security/Patterns/Camo/T_CH_3P_SEC_CAMO_S9.T_CH_3P_SEC_CAMO_S9"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.1,
+        "G": 0.084225,
+        "B": 0.072957,
+        "A": 1.0,
+        "Hex": "59524C"
+      },
+      "Layer One Colour": {
+        "R": 0.3125,
+        "G": 0.3125,
+        "B": 0.3125,
+        "A": 0.0,
+        "Hex": "989898"
+      },
+      "Layer Three Colour": {
+        "R": 0.251435,
+        "G": 0.256,
+        "B": 0.164708,
+        "A": 0.0,
+        "Hex": "898B71"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.0,
+      "Maskless UV Scale": 1.1,
+      "Maskless UV Shift": 0.1,
+      "Layer One UV Scale": 1.1,
+      "Layer One UV Shift": 0.0,
+      "Layer Two UV Scale": 1.1,
+      "Layer Two UV Shift": 0.4,
+      "Roughness Input": 1.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use Pattern Maskless": true,
+      "Use Masking Pattern Maskless": false,
+      "Layer One Use Masking Pattern": false,
+      "Layer One Use Pattern": true,
+      "Use One Layer Mask": true,
+      "Layer Two Use Pattern": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/HAND/Knitted/Textures/T_CH_1P_INS_FingerlessANDKnitted_BC.T_CH_1P_INS_FingerlessANDKnitted_BC",
+    "T_CH_1P_INS_FingerlessANDKnitted_BC": "Insurgency/Content/Animated/Characters/Insurgent/HAND/Knitted/Textures/T_CH_1P_INS_FingerlessANDKnitted_BC.T_CH_1P_INS_FingerlessANDKnitted_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/HAND/Knitted/Textures/T_CH_1P_INS_FingerlessANDKnitted_M.T_CH_1P_INS_FingerlessANDKnitted_M",
+    "T_CH_1P_INS_FingerlessANDKnitted_M": "Insurgency/Content/Animated/Characters/Insurgent/HAND/Knitted/Textures/T_CH_1P_INS_FingerlessANDKnitted_M.T_CH_1P_INS_FingerlessANDKnitted_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HAND/Knitted/Textures/T_CH_1P_INS_FingerlessANDKnitted_N.T_CH_1P_INS_FingerlessANDKnitted_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HAND/Knitted/Textures/T_CH_1P_INS_FingerlessANDKnitted_N.T_CH_1P_INS_FingerlessANDKnitted_N"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 0,
+    "Colors": {
+      "UniformColor": {
+        "R": 0.023716,
+        "G": 0.022239,
+        "B": 0.052083,
+        "A": 0.0,
+        "Hex": "2A2940"
+      },
+      "Colour Maskless": {
+        "R": 0.637597,
+        "G": 0.637597,
+        "B": 0.637597,
+        "A": 1.0,
+        "Hex": "D1D1D1"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.0,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "Use Maskless": true,
+      "MaskWeaponInScope": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Masked",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

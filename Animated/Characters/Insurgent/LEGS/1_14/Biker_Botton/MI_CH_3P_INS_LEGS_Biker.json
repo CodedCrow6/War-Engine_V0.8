@@ -1,0 +1,112 @@
+{
+  "Textures": {
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_14/Biker_Botton/Textures/T_CH_3P_INS_LEGS_Biker_M.T_CH_3P_INS_LEGS_Biker_M",
+    "T_CH_3P_INS_LEGS_Biker_M": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_14/Biker_Botton/Textures/T_CH_3P_INS_LEGS_Biker_M.T_CH_3P_INS_LEGS_Biker_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_14/Biker_Botton/Textures/T_CH_3P_INS_LEGS_Biker_N.T_CH_3P_INS_LEGS_Biker_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_14/Biker_Botton/Textures/T_CH_3P_INS_LEGS_Biker_N.T_CH_3P_INS_LEGS_Biker_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_14/Biker_Botton/Textures/T_CH_3P_INS_LEGS_Biker_MK.T_CH_3P_INS_LEGS_Biker_MK",
+    "T_CH_3P_INS_LEGS_Biker_MK": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_14/Biker_Botton/Textures/T_CH_3P_INS_LEGS_Biker_MK.T_CH_3P_INS_LEGS_Biker_MK",
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_14/Biker_Botton/Textures/T_CH_3P_INS_LEGS_Biker_BC.T_CH_3P_INS_LEGS_Biker_BC",
+    "T_CH_3P_INS_LEGS_Biker_BC": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_14/Biker_Botton/Textures/T_CH_3P_INS_LEGS_Biker_BC.T_CH_3P_INS_LEGS_Biker_BC",
+    "Layer One Pattern": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/T_CH_3P_INS_CAMO_I17.T_CH_3P_INS_CAMO_I17",
+    "T_CH_3P_INS_CAMO_I17": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/T_CH_3P_INS_CAMO_I17.T_CH_3P_INS_CAMO_I17"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.3,
+        "G": 0.224236,
+        "B": 0.15,
+        "A": 1.0,
+        "Hex": "95826C"
+      },
+      "UniformColor": {
+        "R": 0.023716,
+        "G": 0.022239,
+        "B": 0.052083,
+        "A": 0.0,
+        "Hex": "2A2940"
+      },
+      "Blood Color": {
+        "R": 0.088542,
+        "G": 0.000767,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "540200"
+      },
+      "Colour Maskless": {
+        "R": 0.5,
+        "G": 0.5,
+        "B": 0.5,
+        "A": 1.0,
+        "Hex": "BCBCBC"
+      },
+      "Layer One Colour": {
+        "R": 0.24,
+        "G": 0.275,
+        "B": 0.3,
+        "A": 0.0,
+        "Hex": "868F95"
+      },
+      "Layer Two Colour": {
+        "R": 0.339999,
+        "G": 0.376028,
+        "B": 0.4,
+        "A": 1.0,
+        "Hex": "9EA5AA"
+      },
+      "Layer Three Colour": {
+        "R": 0.5,
+        "G": 0.5,
+        "B": 0.5,
+        "A": 0.0,
+        "Hex": "BCBCBC"
+      },
+      "Layer Four Colour": {
+        "R": 0.02,
+        "G": 0.02,
+        "B": 0.02,
+        "A": 0.0,
+        "Hex": "262626"
+      }
+    },
+    "Scalars": {
+      "Base Color Greyscale Multiplier": 4.0,
+      "Dirt Amount": 100.0,
+      "Dirt Mix": 0.75,
+      "Dirt Roughness": 1.0,
+      "Blood Mix": 0.9,
+      "Blood Roughness": 0.55,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "Roughness Multiplier": 1.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Dirt to Roughness": true,
+      "Use Custom Blood": false,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true,
+      "Use Four Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

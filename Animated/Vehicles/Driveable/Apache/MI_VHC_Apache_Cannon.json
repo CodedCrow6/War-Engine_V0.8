@@ -1,0 +1,47 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Vehicles/Driveable/Apache/Textures/T_VHC_Apache_Cannon_BC.T_VHC_Apache_Cannon_BC",
+    "Albedo": "Insurgency/Content/Animated/Vehicles/Driveable/Apache/Textures/T_VHC_Apache_Cannon_BC.T_VHC_Apache_Cannon_BC",
+    "Metalness/Roughness/AO": "Insurgency/Content/Animated/Vehicles/Driveable/Apache/Textures/T_VHC_Apache_Cannon_M.T_VHC_Apache_Cannon_M",
+    "T_VHC_Apache_Cannon_M": "Insurgency/Content/Animated/Vehicles/Driveable/Apache/Textures/T_VHC_Apache_Cannon_M.T_VHC_Apache_Cannon_M",
+    "PM_Normals": "Insurgency/Content/Animated/Vehicles/Driveable/Apache/Textures/T_VHC_Apache_Cannon_N.T_VHC_Apache_Cannon_N",
+    "Normal": "Insurgency/Content/Animated/Vehicles/Driveable/Apache/Textures/T_VHC_Apache_Cannon_N.T_VHC_Apache_Cannon_N"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Scalar Albedo": {
+        "R": 0.05,
+        "G": 0.05,
+        "B": 0.05,
+        "A": 1.0,
+        "Hex": "3F3F3F"
+      }
+    },
+    "Scalars": {
+      "Metalness Input": 1.0,
+      "Roughness Input": 0.5,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "UseMaterialCurve?": false
+    },
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'VehicleArmor'",
+        "ObjectPath": "Insurgency/Content/Environment/Surfaces/VehicleArmor.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

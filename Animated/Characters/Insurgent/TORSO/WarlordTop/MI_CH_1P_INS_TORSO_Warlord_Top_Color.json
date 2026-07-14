@@ -1,0 +1,66 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_1P_INS_TORSO_Warlord_Top_BC.T_CH_1P_INS_TORSO_Warlord_Top_BC",
+    "T_CH_1P_INS_TORSO_Warlord_Top_BC": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_1P_INS_TORSO_Warlord_Top_BC.T_CH_1P_INS_TORSO_Warlord_Top_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_1P_INS_TORSO_Warlord_Top_M.T_CH_1P_INS_TORSO_Warlord_Top_M",
+    "T_CH_1P_INS_TORSO_Warlord_Top_M": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_1P_INS_TORSO_Warlord_Top_M.T_CH_1P_INS_TORSO_Warlord_Top_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_1P_INS_TORSO_Warlord_Top_N.T_CH_1P_INS_TORSO_Warlord_Top_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_1P_INS_TORSO_Warlord_Top_N.T_CH_1P_INS_TORSO_Warlord_Top_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_1P_INS_TORSO_Warlord_Top_MK.T_CH_1P_INS_TORSO_Warlord_Top_MK",
+    "T_CH_1P_INS_TORSO_Warlord_Top_MK": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_1P_INS_TORSO_Warlord_Top_MK.T_CH_1P_INS_TORSO_Warlord_Top_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.029557,
+        "G": 0.025187,
+        "B": 0.014444,
+        "A": 1.0,
+        "Hex": "302C20"
+      },
+      "Colour Maskless": {
+        "R": 0.55,
+        "G": 0.1925,
+        "B": 0.252083,
+        "A": 1.0,
+        "Hex": "C4798A"
+      },
+      "Layer One Colour": {
+        "R": 0.029557,
+        "G": 0.029557,
+        "B": 0.029557,
+        "A": 1.0,
+        "Hex": "303030"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.75,
+      "Maskless UV Scale": 1.0,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.8,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

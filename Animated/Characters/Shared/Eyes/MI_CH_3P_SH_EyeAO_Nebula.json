@@ -1,0 +1,27 @@
+{
+  "Textures": {
+    "EyeAO": "Insurgency/Content/Animated/Characters/Insurgent/HEAD/JuggernautHead/Textures/T_CH_SH_EyeAO2_Juggernaut_BC.T_CH_SH_EyeAO2_Juggernaut_BC",
+    "T_CH_SH_EyeAO2_Juggernaut_BC": "Insurgency/Content/Animated/Characters/Insurgent/HEAD/JuggernautHead/Textures/T_CH_SH_EyeAO2_Juggernaut_BC.T_CH_SH_EyeAO2_Juggernaut_BC"
+  },
+  "Parameters": {
+    "BlendMode": 2,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Translucent",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": false,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": true,
+    "IsNull": false
+  }
+}

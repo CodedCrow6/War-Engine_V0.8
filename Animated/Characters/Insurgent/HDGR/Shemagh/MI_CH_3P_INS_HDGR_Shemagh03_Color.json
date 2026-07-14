@@ -1,0 +1,130 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Shemagh/Textures/T_CH_3P_INS_HDGR_Shemagh03_BC.T_CH_3P_INS_HDGR_Shemagh03_BC",
+    "T_CH_3P_INS_HDGR_Shemagh03_BC": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Shemagh/Textures/T_CH_3P_INS_HDGR_Shemagh03_BC.T_CH_3P_INS_HDGR_Shemagh03_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Shemagh/Textures/T_CH_3P_INS_HDGR_Shemagh03_M.T_CH_3P_INS_HDGR_Shemagh03_M",
+    "T_CH_3P_INS_HDGR_Shemagh03_M": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Shemagh/Textures/T_CH_3P_INS_HDGR_Shemagh03_M.T_CH_3P_INS_HDGR_Shemagh03_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Shemagh/Textures/T_CH_3P_INS_HDGR_Shemagh03_N.T_CH_3P_INS_HDGR_Shemagh03_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Shemagh/Textures/T_CH_3P_INS_HDGR_Shemagh03_N.T_CH_3P_INS_HDGR_Shemagh03_N"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.1,
+        "G": 0.084225,
+        "B": 0.072957,
+        "A": 1.0,
+        "Hex": "59524C"
+      },
+      "Colour Maskless": {
+        "R": 0.08,
+        "G": 0.08,
+        "B": 0.08,
+        "A": 1.0,
+        "Hex": "505050"
+      },
+      "Maskless Pattern Colour": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      },
+      "Maskless Pattern Base Colour": {
+        "R": 0.03125,
+        "G": 0.03125,
+        "B": 0.03125,
+        "A": 0.0,
+        "Hex": "313131"
+      },
+      "Layer One Pattern Colour": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      },
+      "Layer One Pattern Base Colour": {
+        "R": 0.03125,
+        "G": 0.03125,
+        "B": 0.03125,
+        "A": 0.0,
+        "Hex": "313131"
+      },
+      "Layer Two Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer Two Pattern Colour": {
+        "R": 0.442708,
+        "G": 0.317177,
+        "B": 0.153649,
+        "A": 0.0,
+        "Hex": "B2996D"
+      },
+      "Layer Two Pattern Base Colour": {
+        "R": 0.03125,
+        "G": 0.03125,
+        "B": 0.03125,
+        "A": 0.0,
+        "Hex": "313131"
+      },
+      "Layer Three Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer Three Pattern Colour": {
+        "R": 0.442708,
+        "G": 0.317177,
+        "B": 0.153649,
+        "A": 0.0,
+        "Hex": "B2996D"
+      },
+      "Layer Three Pattern Base Colour": {
+        "R": 0.03125,
+        "G": 0.03125,
+        "B": 0.03125,
+        "A": 0.0,
+        "Hex": "313131"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 1.0,
+      "Maskless UV Scale": 5.75,
+      "Maskless UV Shift": 0.993952,
+      "Layer One UV Scale": 2.0,
+      "Layer One UV Shift": 0.97841,
+      "Layer Two UV Scale": 5.75,
+      "Layer Two UV Shift": -4.064034,
+      "Layer Three UV Scale": 5.75,
+      "Layer Three UV Shift": 0.318292,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "Use Maskless": true,
+      "Use Masking Pattern Maskless": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

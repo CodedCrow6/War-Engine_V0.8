@@ -1,0 +1,92 @@
+{
+  "Textures": {
+    "ScarAlpha": "Insurgency/Content/Animated/Characters/Shared/ARM/Badday/T_CH_1P_SEC_ARM_Baddayscar_MK.T_CH_1P_SEC_ARM_Baddayscar_MK",
+    "PM_SpecularMasks": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_1P_GEN_ARMS_Female_Bare_M.T_CH_1P_GEN_ARMS_Female_Bare_M",
+    "T_CH_1P_SEC_ARM_Baddayscar_MK": "Insurgency/Content/Animated/Characters/Shared/ARM/Badday/T_CH_1P_SEC_ARM_Baddayscar_MK.T_CH_1P_SEC_ARM_Baddayscar_MK",
+    "ScarBaseColour": "Insurgency/Content/Animated/Characters/Shared/ARM/Badday/T_CH_1P_SEC_ARM_Baddayscar_BC.T_CH_1P_SEC_ARM_Baddayscar_BC",
+    "T_CH_1P_SEC_ARM_Baddayscar_BC": "Insurgency/Content/Animated/Characters/Shared/ARM/Badday/T_CH_1P_SEC_ARM_Baddayscar_BC.T_CH_1P_SEC_ARM_Baddayscar_BC",
+    "ScarMAsk": "Insurgency/Content/Animated/Characters/Shared/ARM/Badday/T_CH_1P_SEC_ARM_Baddayscar_M.T_CH_1P_SEC_ARM_Baddayscar_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_1P_GEN_ARMS_Female_Bare_N.T_CH_1P_GEN_ARMS_Female_Bare_N",
+    "ScarNormal": "Insurgency/Content/Animated/Characters/Shared/ARM/Badday/T_CH_1P_SEC_ARM_Baddayscar_N.T_CH_1P_SEC_ARM_Baddayscar_N",
+    "TattooLeft Mask": "Insurgency/Content/Animated/Characters/Security/Patterns/T_CH_3P_SEC_PAT_TattooTest.T_CH_3P_SEC_PAT_TattooTest",
+    "T_CH_3P_SEC_PAT_TattooTest": "Insurgency/Content/Animated/Characters/Security/Patterns/T_CH_3P_SEC_PAT_TattooTest.T_CH_3P_SEC_PAT_TattooTest",
+    "TattooRight Mask": "Insurgency/Content/Animated/Characters/Security/Patterns/T_CH_3P_SEC_PAT_TattooTest.T_CH_3P_SEC_PAT_TattooTest",
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_1P_GEN_ARMS_Female_Bare_BC.T_CH_1P_GEN_ARMS_Female_Bare_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_1P_GEN_ARMS_Female_Bare_BC.T_CH_1P_GEN_ARMS_Female_Bare_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_1P_GEN_ARMS_Female_Bare_M.T_CH_1P_GEN_ARMS_Female_Bare_M",
+    "T_CH_1P_GEN_ARMS_Female_Bare_M": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_1P_GEN_ARMS_Female_Bare_M.T_CH_1P_GEN_ARMS_Female_Bare_M",
+    "Normal": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_1P_GEN_ARMS_Female_Bare_N.T_CH_1P_GEN_ARMS_Female_Bare_N"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 5,
+    "Colors": {
+      "TattooLeft Channel": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "TattooLeft Color": {
+        "R": 0.01,
+        "G": 0.01,
+        "B": 0.01,
+        "A": 1.0,
+        "Hex": "191919"
+      },
+      "TattooRight Channel": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "TattooRight Color": {
+        "R": 0.01,
+        "G": 0.01,
+        "B": 0.01,
+        "A": 1.0,
+        "Hex": "191919"
+      },
+      "Skin Tint": {
+        "R": 0.645,
+        "G": 0.504999,
+        "B": 0.325725,
+        "A": 1.0,
+        "Hex": "D2BD9B"
+      }
+    },
+    "Scalars": {
+      "ScarOverlay": 0.0,
+      "TattooLeft Alpha": 0.0,
+      "TattooRight Alpha": 0.0,
+      "RoughnessMax": 1.258614,
+      "RoughnessMin": 0.209524,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "MaskWeaponInScope": true,
+      "Use Tattoos": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "bOverrideSubsurfaceProfile": true,
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_SubsurfaceProfile",
+        "OpacityMaskClipValue": 0.3333
+      },
+      "SubsurfaceProfile": {
+        "ObjectName": "SubsurfaceProfile'SSP_SEC_1P_Arms'",
+        "ObjectPath": "Insurgency/Content/Animated/Shared/Materials/ProductionMaterials/SSP_SEC_1P_Arms.0"
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

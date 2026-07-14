@@ -1,0 +1,80 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Balaclava/Textures/T_CH_3P_INS_HDGR_Balaclava2Hole_BC.T_CH_3P_INS_HDGR_Balaclava2Hole_BC",
+    "T_CH_3P_INS_HDGR_Balaclava2Hole_BC": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Balaclava/Textures/T_CH_3P_INS_HDGR_Balaclava2Hole_BC.T_CH_3P_INS_HDGR_Balaclava2Hole_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Balaclava/Textures/T_CH_3P_INS_HDGR_Balaclava2Hole_M.T_CH_3P_INS_HDGR_Balaclava2Hole_M",
+    "T_CH_3P_INS_HDGR_Balaclava2Hole_M": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Balaclava/Textures/T_CH_3P_INS_HDGR_Balaclava2Hole_M.T_CH_3P_INS_HDGR_Balaclava2Hole_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Balaclava/Textures/T_CH_3P_INS_HDGR_Balaclava2Hole_N.T_CH_3P_INS_HDGR_Balaclava2Hole_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Balaclava/Textures/T_CH_3P_INS_HDGR_Balaclava2Hole_N.T_CH_3P_INS_HDGR_Balaclava2Hole_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/WarlordShemagh/Textures/T_CH_3P_INS_HDGR_Warlord_Balaclava_MK.T_CH_3P_INS_HDGR_Warlord_Balaclava_MK",
+    "T_CH_3P_INS_HDGR_Warlord_Balaclava_MK": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/WarlordShemagh/Textures/T_CH_3P_INS_HDGR_Warlord_Balaclava_MK.T_CH_3P_INS_HDGR_Warlord_Balaclava_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "UniformColor": {
+        "R": 0.012345,
+        "G": 0.0,
+        "B": 0.421875,
+        "A": 0.0,
+        "Hex": "1D00AE"
+      },
+      "Dirt Color": {
+        "R": 0.049707,
+        "G": 0.049707,
+        "B": 0.049707,
+        "A": 1.0,
+        "Hex": "3F3F3F"
+      },
+      "Colour Maskless": {
+        "R": 0.01,
+        "G": 0.01,
+        "B": 0.01,
+        "A": 0.0,
+        "Hex": "191919"
+      },
+      "Layer One Colour": {
+        "R": 0.4,
+        "G": 0.4,
+        "B": 0.4,
+        "A": 0.0,
+        "Hex": "AAAAAA"
+      },
+      "Layer Two Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.9,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "Roughness Multiplier": 1.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true,
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Shared/VIP/Textures/T_CH_3P_GEN_HEAD_VIP2_BC.T_CH_3P_GEN_HEAD_VIP2_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Shared/VIP/Textures/T_CH_3P_GEN_HEAD_VIP2_BC.T_CH_3P_GEN_HEAD_VIP2_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Shared/VIP/Textures/T_CH_3P_GEN_HEAD_VIP2_M.T_CH_3P_GEN_HEAD_VIP2_M",
+    "T_CH_3P_GEN_HEAD_VIP2_M": "Insurgency/Content/Animated/Characters/Shared/VIP/Textures/T_CH_3P_GEN_HEAD_VIP2_M.T_CH_3P_GEN_HEAD_VIP2_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Security/HEAD/Asian/textures/T_CH_3P_SEC_HEAD_Asian01_N.T_CH_3P_SEC_HEAD_Asian01_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Security/HEAD/Asian/textures/T_CH_3P_SEC_HEAD_Asian01_N.T_CH_3P_SEC_HEAD_Asian01_N"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 5,
+    "Colors": {
+      "Skin Tint": {
+        "R": 0.755208,
+        "G": 0.520678,
+        "B": 0.334337,
+        "A": 1.0,
+        "Hex": "E2BF9D"
+      }
+    },
+    "Scalars": {
+      "RoughnessMax": 0.907665,
+      "RoughnessMin": 0.228571,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_SubsurfaceProfile",
+        "OpacityMaskClipValue": 0.3333
+      },
+      "SubsurfaceProfile": {
+        "ObjectName": "SubsurfaceProfile'SSP_SEC_HEAD_Testing'",
+        "ObjectPath": "Insurgency/Content/Animated/Shared/Materials/ProductionMaterials/SSP_SEC_HEAD_Testing.0"
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

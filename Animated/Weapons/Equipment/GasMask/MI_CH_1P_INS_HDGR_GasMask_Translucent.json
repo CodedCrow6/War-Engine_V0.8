@@ -1,0 +1,36 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Gasmask/Textures/T_CH_3P_INS_HDGR_GasMask_BC.T_CH_3P_INS_HDGR_GasMask_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Gasmask/Textures/T_CH_3P_INS_HDGR_GasMask_BC.T_CH_3P_INS_HDGR_GasMask_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Gasmask/Textures/T_CH_3P_INS_HDGR_GasMask_M.T_CH_3P_INS_HDGR_GasMask_M",
+    "T_CH_3P_INS_HDGR_GasMask_M": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Gasmask/Textures/T_CH_3P_INS_HDGR_GasMask_M.T_CH_3P_INS_HDGR_GasMask_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Gasmask/Textures/T_CH_3P_INS_HDGR_GasMask_N.T_CH_3P_INS_HDGR_GasMask_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/Gasmask/Textures/T_CH_3P_INS_HDGR_GasMask_N.T_CH_3P_INS_HDGR_GasMask_N"
+  },
+  "Parameters": {
+    "BlendMode": 2,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Alpha in Albedo": true,
+      "Glass": false
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Translucent",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": true,
+    "IsNull": false
+  }
+}

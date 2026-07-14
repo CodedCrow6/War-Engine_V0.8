@@ -1,0 +1,30 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Particles/Textures/FireSupport/SM_InsGasRocket_BaseColor.SM_InsGasRocket_BaseColor",
+    "Albedo": "Insurgency/Content/Animated/Particles/Textures/FireSupport/SM_InsGasRocket_BaseColor.SM_InsGasRocket_BaseColor"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'Metal'",
+        "ObjectPath": "Insurgency/Content/Environment/Surfaces/Metal.0"
+      },
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "Textures": {},
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 9,
+    "Colors": {
+      "Eye Iris Color": {
+        "R": 0.135417,
+        "G": 0.074586,
+        "B": 0.052192,
+        "A": 0.0,
+        "Hex": "674D40"
+      },
+      "Eye Iris Overlay Color": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "000000"
+      }
+    },
+    "Scalars": {
+      "LimbusDarkScale": 1.947529,
+      "LimbusPow": 5.509511,
+      "ScleraRougness": 0.166909,
+      "Veins": 1.158093,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "ShadingModel": "MSM_Eye",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": false,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": true
+  }
+}

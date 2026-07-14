@@ -1,0 +1,28 @@
+{
+  "Textures": {
+    "BaseTexture": "Insurgency/Content/Animated/Particles/Textures/Nature/T_Newspaper_01_BC.T_Newspaper_01_BC",
+    "T_Newspaper_01_BC": "Insurgency/Content/Animated/Particles/Textures/Nature/T_Newspaper_01_BC.T_Newspaper_01_BC"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": false,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

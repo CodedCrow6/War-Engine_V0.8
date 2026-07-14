@@ -1,0 +1,30 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Particles/Meshes/FireSupport/IEDParticles/Textures/SHRAP_D.SHRAP_D",
+    "Albedo": "Insurgency/Content/Animated/Particles/Meshes/FireSupport/IEDParticles/Textures/SHRAP_D.SHRAP_D"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'Metal'",
+        "ObjectPath": "Insurgency/Content/Environment/Surfaces/Metal.0"
+      },
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

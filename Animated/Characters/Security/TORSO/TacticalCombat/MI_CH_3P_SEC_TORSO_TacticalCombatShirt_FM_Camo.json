@@ -1,0 +1,96 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_BC.T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_BC",
+    "T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_BC": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_BC.T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_M.T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_M",
+    "T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_M": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_M.T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_N.T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_N.T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_MK.T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_MK",
+    "T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_MK": "Insurgency/Content/Animated/Characters/Security/TORSO/TacticalCombat/Textures/T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_MK.T_CH_3P_SEC_TORSO_TacticalCombatShirt_FM_MK",
+    "Layer One Pattern": "Insurgency/Content/Animated/Characters/Security/Patterns/Camo/T_CH_3P_SEC_CAMO_S9.T_CH_3P_SEC_CAMO_S9",
+    "T_CH_3P_SEC_CAMO_S9": "Insurgency/Content/Animated/Characters/Security/Patterns/Camo/T_CH_3P_SEC_CAMO_S9.T_CH_3P_SEC_CAMO_S9",
+    "Layer Two Pattern": "Insurgency/Content/Animated/Characters/Security/Patterns/Camo/T_CH_3P_SEC_CAMO_S9.T_CH_3P_SEC_CAMO_S9",
+    "Layer Four Pattern": "Insurgency/Content/Animated/Characters/Security/Patterns/Camo/T_CH_3P_SEC_CAMO_S9.T_CH_3P_SEC_CAMO_S9"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "000000"
+      },
+      "Colour Maskless": {
+        "R": 0.37737,
+        "G": 0.438,
+        "B": 0.281805,
+        "A": 0.0,
+        "Hex": "A5B191"
+      },
+      "Layer One Colour": {
+        "R": 0.208333,
+        "G": 0.148837,
+        "B": 0.07053,
+        "A": 0.0,
+        "Hex": "7E6C4B"
+      },
+      "Layer Three Colour": {
+        "R": 0.114078,
+        "G": 0.158,
+        "B": 0.044848,
+        "A": 1.0,
+        "Hex": "5F6F3C"
+      },
+      "Layer Four Colour": {
+        "R": 0.230698,
+        "G": 0.354,
+        "B": 0.190806,
+        "A": 0.0,
+        "Hex": "84A179"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.866667,
+      "Layer One UV Scale": 1.5,
+      "Layer One UV Shift": 0.0,
+      "Layer One UV Rotate": 7.0,
+      "Layer Two UV Scale": 1.3,
+      "Layer Two UV Shift": -1.0,
+      "Layer Three UV Scale": 1.3,
+      "Layer Three UV Shift": 0.0,
+      "Layer Four UV Scale": 1.3,
+      "Layer Four UV Shift": 0.0,
+      "Layer Four UV Rotate": 0.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Layer One Use Pattern": true,
+      "Use One Layer Mask": true,
+      "Layer Two Use Pattern": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true,
+      "Layer Four Use Pattern": true,
+      "Use Four Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

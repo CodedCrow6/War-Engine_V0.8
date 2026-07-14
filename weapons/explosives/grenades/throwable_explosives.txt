@@ -1,0 +1,11 @@
+Fragmentation:
+	F1
+	RGD-5
+Smoke Grenades:
+	M43 - WHITE,RED,GREEN,BLUE,PURPLE,ORANGE
+FlashBang:
+	M84
+Chemical Irritant:
+	M7A3 CS
+Improvised:
+	Molotov Cocktail

@@ -1,0 +1,112 @@
+{
+  "Textures": {
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_15/MountainNomad_Bottom/Textures/T_CH_3P_INS_LEGS_Mountain_Nomad_M.T_CH_3P_INS_LEGS_Mountain_Nomad_M",
+    "T_CH_3P_INS_LEGS_Mountain_Nomad_M": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_15/MountainNomad_Bottom/Textures/T_CH_3P_INS_LEGS_Mountain_Nomad_M.T_CH_3P_INS_LEGS_Mountain_Nomad_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_15/MountainNomad_Bottom/Textures/T_CH_3P_INS_LEGS_Mountain_Nomad_N.T_CH_3P_INS_LEGS_Mountain_Nomad_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_15/MountainNomad_Bottom/Textures/T_CH_3P_INS_LEGS_Mountain_Nomad_N.T_CH_3P_INS_LEGS_Mountain_Nomad_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_15/MountainNomad_Bottom/Textures/T_CH_3P_INS_LEGS_Mountain_Nomad_MK.T_CH_3P_INS_LEGS_Mountain_Nomad_MK",
+    "T_CH_3P_INS_LEGS_Mountain_Nomad_MK": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_15/MountainNomad_Bottom/Textures/T_CH_3P_INS_LEGS_Mountain_Nomad_MK.T_CH_3P_INS_LEGS_Mountain_Nomad_MK",
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_15/MountainNomad_Bottom/Textures/T_CH_3P_INS_LEGS_Mountain_Nomad_BC.T_CH_3P_INS_LEGS_Mountain_Nomad_BC",
+    "T_CH_3P_INS_LEGS_Mountain_Nomad_BC": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/1_15/MountainNomad_Bottom/Textures/T_CH_3P_INS_LEGS_Mountain_Nomad_BC.T_CH_3P_INS_LEGS_Mountain_Nomad_BC",
+    "Layer One Pattern": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/T_CH_3P_INS_CAMO_I17.T_CH_3P_INS_CAMO_I17",
+    "T_CH_3P_INS_CAMO_I17": "Insurgency/Content/Animated/Characters/Insurgent/Patterns/T_CH_3P_INS_CAMO_I17.T_CH_3P_INS_CAMO_I17"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.1,
+        "G": 0.074745,
+        "B": 0.05,
+        "A": 1.0,
+        "Hex": "594D3F"
+      },
+      "UniformColor": {
+        "R": 0.023716,
+        "G": 0.022239,
+        "B": 0.052083,
+        "A": 0.0,
+        "Hex": "2A2940"
+      },
+      "Blood Color": {
+        "R": 0.088542,
+        "G": 0.000767,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "540200"
+      },
+      "Colour Maskless": {
+        "R": 0.18,
+        "G": 0.27,
+        "B": 0.45,
+        "A": 1.0,
+        "Hex": "768EB3"
+      },
+      "Layer One Colour": {
+        "R": 0.105,
+        "G": 0.186667,
+        "B": 0.35,
+        "A": 0.0,
+        "Hex": "5B78A0"
+      },
+      "Layer Two Colour": {
+        "R": 0.8,
+        "G": 0.672,
+        "B": 0.64,
+        "A": 0.0,
+        "Hex": "E8D6D2"
+      },
+      "Layer Three Colour": {
+        "R": 1.0,
+        "G": 0.333333,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "FF9C00"
+      },
+      "Layer Four Colour": {
+        "R": 0.6,
+        "G": 0.6,
+        "B": 0.6,
+        "A": 0.0,
+        "Hex": "CCCCCC"
+      }
+    },
+    "Scalars": {
+      "Base Color Greyscale Multiplier": 2.0,
+      "Dirt Amount": 100.0,
+      "Dirt Mix": 0.8,
+      "Dirt Roughness": 1.0,
+      "Blood Mix": 0.9,
+      "Blood Roughness": 0.55,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "Roughness Multiplier": 1.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Dirt to Roughness": true,
+      "Use Custom Blood": false,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true,
+      "Use Four Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

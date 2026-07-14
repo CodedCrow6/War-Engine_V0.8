@@ -1,0 +1,52 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Shared/Materials/Textures/T_White_Billet.T_White_Billet",
+    "Albedo": "Insurgency/Content/Animated/Shared/Materials/Textures/T_White_Billet.T_White_Billet",
+    "Masks": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/1_14/Biker_Helmet/Textures/T_CH_3P_INS_HDGR_Biker_M.T_CH_3P_INS_HDGR_Biker_M",
+    "T_CH_3P_INS_HDGR_Biker_M": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/1_14/Biker_Helmet/Textures/T_CH_3P_INS_HDGR_Biker_M.T_CH_3P_INS_HDGR_Biker_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/1_14/Biker_Helmet/Textures/T_CH_3P_INS_HDGR_Biker_N.T_CH_3P_INS_HDGR_Biker_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/HDGR/1_14/Biker_Helmet/Textures/T_CH_3P_INS_HDGR_Biker_N.T_CH_3P_INS_HDGR_Biker_N"
+  },
+  "Parameters": {
+    "BlendMode": 5,
+    "ShadingModel": 0,
+    "Colors": {
+      "Colour Maskless": {
+        "R": 0.4,
+        "G": 0.4,
+        "B": 0.4,
+        "A": 1.0,
+        "Hex": "AAAAAA"
+      }
+    },
+    "Scalars": {
+      "Opacity Multiplier": 1.0,
+      "Roughness Power": 0.8,
+      "Thickness": 0.314,
+      "Reflective Color Boost": 2.0,
+      "Reflective Mix": 0.05,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Use Clear Color": true,
+      "Use Only Opacity": true,
+      "Alpha in Albedo": false,
+      "Glass": true,
+      "Invert Metalness for Transmission": false,
+      "Enable Coating": false
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_AlphaComposite",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

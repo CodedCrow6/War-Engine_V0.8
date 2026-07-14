@@ -1,0 +1,91 @@
+{
+  "Textures": {
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_15/MountainNomad_Top/Textures/T_CH_3P_INS_TORSO_Mountain_Nomad_M.T_CH_3P_INS_TORSO_Mountain_Nomad_M",
+    "T_CH_3P_INS_TORSO_Mountain_Nomad_M": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_15/MountainNomad_Top/Textures/T_CH_3P_INS_TORSO_Mountain_Nomad_M.T_CH_3P_INS_TORSO_Mountain_Nomad_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_15/MountainNomad_Top/Textures/T_CH_3P_INS_TORSO_Mountain_Nomad_N.T_CH_3P_INS_TORSO_Mountain_Nomad_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_15/MountainNomad_Top/Textures/T_CH_3P_INS_TORSO_Mountain_Nomad_N.T_CH_3P_INS_TORSO_Mountain_Nomad_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_15/MountainNomad_Top/Textures/T_CH_3P_INS_TORSO_Mountain_Nomad_MK.T_CH_3P_INS_TORSO_Mountain_Nomad_MK",
+    "T_CH_3P_INS_TORSO_Mountain_Nomad_MK": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_15/MountainNomad_Top/Textures/T_CH_3P_INS_TORSO_Mountain_Nomad_MK.T_CH_3P_INS_TORSO_Mountain_Nomad_MK",
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_15/MountainNomad_Top/Textures/T_CH_3P_INS_TORSO_Mountain_Nomad_BC.T_CH_3P_INS_TORSO_Mountain_Nomad_BC",
+    "T_CH_3P_INS_TORSO_Mountain_Nomad_BC": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/1_15/MountainNomad_Top/Textures/T_CH_3P_INS_TORSO_Mountain_Nomad_BC.T_CH_3P_INS_TORSO_Mountain_Nomad_BC"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.1,
+        "G": 0.07454,
+        "B": 0.05,
+        "A": 1.0,
+        "Hex": "594D3F"
+      },
+      "Colour Maskless": {
+        "R": 0.14996,
+        "G": 0.119538,
+        "B": 0.088656,
+        "A": 0.0,
+        "Hex": "6C6154"
+      },
+      "Layer One Colour": {
+        "R": 0.502887,
+        "G": 0.584079,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "BCC9FF"
+      },
+      "Layer Two Colour": {
+        "R": 0.401978,
+        "G": 0.266356,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "AA8D00"
+      },
+      "Layer Three Colour": {
+        "R": 0.4,
+        "G": 0.4,
+        "B": 0.12,
+        "A": 1.0,
+        "Hex": "AAAA61"
+      },
+      "Layer Four Colour": {
+        "R": 0.9,
+        "G": 0.6,
+        "B": 1.5,
+        "A": 1.0,
+        "Hex": "F4CCFF"
+      }
+    },
+    "Scalars": {
+      "Dirt Amount": 100.0,
+      "Dirt Mix": 0.8,
+      "Maskless UV Scale": 1.0,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.8,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Custom Blood": false,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true,
+      "Use Four Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

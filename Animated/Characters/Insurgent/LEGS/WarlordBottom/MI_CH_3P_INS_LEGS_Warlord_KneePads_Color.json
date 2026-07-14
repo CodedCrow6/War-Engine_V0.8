@@ -1,0 +1,87 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/WarlordBottom/Textures/T_CH_3P_INS_Knee_pad_BC.T_CH_3P_INS_Knee_pad_BC",
+    "T_CH_3P_INS_Knee_pad_BC": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/WarlordBottom/Textures/T_CH_3P_INS_Knee_pad_BC.T_CH_3P_INS_Knee_pad_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/WarlordBottom/Textures/T_CH_3P_INS_Knee_pad_M.T_CH_3P_INS_Knee_pad_M",
+    "T_CH_3P_INS_Knee_pad_M": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/WarlordBottom/Textures/T_CH_3P_INS_Knee_pad_M.T_CH_3P_INS_Knee_pad_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/WarlordBottom/Textures/T_CH_3P_INS_Knee_pad_N.T_CH_3P_INS_Knee_pad_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/WarlordBottom/Textures/T_CH_3P_INS_Knee_pad_N.T_CH_3P_INS_Knee_pad_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/WarlordBottom/Textures/T_CH_3P_INS_Knee_pad_MK.T_CH_3P_INS_Knee_pad_MK",
+    "T_CH_3P_INS_Knee_pad_MK": "Insurgency/Content/Animated/Characters/Insurgent/LEGS/WarlordBottom/Textures/T_CH_3P_INS_Knee_pad_MK.T_CH_3P_INS_Knee_pad_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "UniformColor": {
+        "R": 0.023716,
+        "G": 0.022239,
+        "B": 0.052083,
+        "A": 0.0,
+        "Hex": "2A2940"
+      },
+      "Dirt Color": {
+        "R": 0.1,
+        "G": 0.1,
+        "B": 0.1,
+        "A": 1.0,
+        "Hex": "595959"
+      },
+      "Colour Maskless": {
+        "R": 0.07,
+        "G": 0.07,
+        "B": 0.07,
+        "A": 1.0,
+        "Hex": "4B4B4B"
+      },
+      "Layer One Colour": {
+        "R": 0.09375,
+        "G": 0.09375,
+        "B": 0.09375,
+        "A": 0.0,
+        "Hex": "565656"
+      },
+      "Layer Two Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer Three Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.6,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.75,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": false,
+      "Use Two Layer Mask": false,
+      "Use Three Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

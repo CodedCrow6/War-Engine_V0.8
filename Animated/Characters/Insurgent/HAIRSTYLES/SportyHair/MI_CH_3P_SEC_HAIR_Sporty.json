@@ -1,0 +1,56 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/FauxHawk/Textures/T_CH_ShaderTesting_Hair_BC.T_CH_ShaderTesting_Hair_BC",
+    "Diffuse": "Insurgency/Content/Animated/Characters/Security/HAIRSTYLES/FauxHawk/Textures/T_CH_ShaderTesting_Hair_BC.T_CH_ShaderTesting_Hair_BC",
+    "Alpha": "Insurgency/Content/Animated/Characters/Insurgent/HAIRSTYLES/SportyHair/Textures/T_CH_INS_SportyCards_Hair_Alpha.T_CH_INS_SportyCards_Hair_Alpha",
+    "T_CH_INS_SportyCards_Hair_Alpha": "Insurgency/Content/Animated/Characters/Insurgent/HAIRSTYLES/SportyHair/Textures/T_CH_INS_SportyCards_Hair_Alpha.T_CH_INS_SportyCards_Hair_Alpha",
+    "Depth": "Insurgency/Content/Animated/Characters/Insurgent/HAIRSTYLES/SportyHair/Textures/T_CH_INS_SportyCards_Hair_Depth.T_CH_INS_SportyCards_Hair_Depth",
+    "T_CH_INS_SportyCards_Hair_Depth": "Insurgency/Content/Animated/Characters/Insurgent/HAIRSTYLES/SportyHair/Textures/T_CH_INS_SportyCards_Hair_Depth.T_CH_INS_SportyCards_Hair_Depth",
+    "Root": "Insurgency/Content/Animated/Characters/Insurgent/HAIRSTYLES/SportyHair/Textures/T_CH_INS_SportyCards_Hair_Root.T_CH_INS_SportyCards_Hair_Root",
+    "T_CH_INS_SportyCards_Hair_Root": "Insurgency/Content/Animated/Characters/Insurgent/HAIRSTYLES/SportyHair/Textures/T_CH_INS_SportyCards_Hair_Root.T_CH_INS_SportyCards_Hair_Root",
+    "Unique_Hair_Value": "Insurgency/Content/Animated/Characters/Insurgent/HAIRSTYLES/SportyHair/Textures/T_CH_INS_SportyCards_Hair_ID.T_CH_INS_SportyCards_Hair_ID",
+    "T_CH_INS_SportyCards_Hair_ID": "Insurgency/Content/Animated/Characters/Insurgent/HAIRSTYLES/SportyHair/Textures/T_CH_INS_SportyCards_Hair_ID.T_CH_INS_SportyCards_Hair_ID"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 7,
+    "Colors": {
+      "RootColor": {
+        "R": 0.05,
+        "G": 0.01691,
+        "B": 0.011684,
+        "A": 1.0,
+        "Hex": "3F231C"
+      },
+      "TipColor": {
+        "R": 0.1,
+        "G": 0.062084,
+        "B": 0.045575,
+        "A": 1.0,
+        "Hex": "59463C"
+      }
+    },
+    "Scalars": {
+      "PixelDepthOffset": 0.0,
+      "Grease": 0.0,
+      "Root Occlusion": 0.98,
+      "Tip Bias": 0.8,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_Hair",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

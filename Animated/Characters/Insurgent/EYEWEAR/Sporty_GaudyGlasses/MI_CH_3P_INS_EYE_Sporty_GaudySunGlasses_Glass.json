@@ -1,0 +1,49 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Sporty_GaudyGlasses/Textures/T_CH_INS_Gaudy_Sunglasses_BC_.T_CH_INS_Gaudy_Sunglasses_BC_",
+    "Albedo": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Sporty_GaudyGlasses/Textures/T_CH_INS_Gaudy_Sunglasses_BC_.T_CH_INS_Gaudy_Sunglasses_BC_",
+    "Masks": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Sporty_GaudyGlasses/Textures/T_CH_INS_Gaudy_Sunglasses_M.T_CH_INS_Gaudy_Sunglasses_M",
+    "T_CH_INS_Gaudy_Sunglasses_M": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Sporty_GaudyGlasses/Textures/T_CH_INS_Gaudy_Sunglasses_M.T_CH_INS_Gaudy_Sunglasses_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Sporty_GaudyGlasses/Textures/T_CH_INS_Gaudy_Sunglasses_N.T_CH_INS_Gaudy_Sunglasses_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Sporty_GaudyGlasses/Textures/T_CH_INS_Gaudy_Sunglasses_N.T_CH_INS_Gaudy_Sunglasses_N"
+  },
+  "Parameters": {
+    "BlendMode": 5,
+    "ShadingModel": 0,
+    "Colors": {
+      "Colour Maskless": {
+        "R": 0.401978,
+        "G": 0.401978,
+        "B": 0.119538,
+        "A": 0.498039,
+        "Hex": "7FAAAA61"
+      }
+    },
+    "Scalars": {
+      "Reflective Color Boost": 1.0,
+      "Reflective Mix": 0.0,
+      "Roughness Power": 1.5,
+      "Thickness": 0.314,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Alpha in Albedo": true,
+      "Glass": true,
+      "Invert Metalness for Transmission": false,
+      "Enable Coating": false
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_AlphaComposite",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/PrisonerTop/Textures/T_CH_1P_INS_TORSO_Prisoner_BC.T_CH_1P_INS_TORSO_Prisoner_BC",
+    "T_CH_1P_INS_TORSO_Prisoner_BC": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/PrisonerTop/Textures/T_CH_1P_INS_TORSO_Prisoner_BC.T_CH_1P_INS_TORSO_Prisoner_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/PrisonerTop/Textures/T_CH_1P_INS_TORSO_Prisoner_M.T_CH_1P_INS_TORSO_Prisoner_M",
+    "T_CH_1P_INS_TORSO_Prisoner_M": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/PrisonerTop/Textures/T_CH_1P_INS_TORSO_Prisoner_M.T_CH_1P_INS_TORSO_Prisoner_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/PrisonerTop/Textures/T_CH_1P_INS_TORSO_Prisoner_N.T_CH_1P_INS_TORSO_Prisoner_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/PrisonerTop/Textures/T_CH_1P_INS_TORSO_Prisoner_N.T_CH_1P_INS_TORSO_Prisoner_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/PrisonerTop/Textures/T_CH_1P_INS_TORSO_Prisoner_MK.T_CH_1P_INS_TORSO_Prisoner_MK",
+    "T_CH_1P_INS_TORSO_Prisoner_MK": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/PrisonerTop/Textures/T_CH_1P_INS_TORSO_Prisoner_MK.T_CH_1P_INS_TORSO_Prisoner_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.08,
+        "G": 0.037066,
+        "B": 0.024,
+        "A": 1.0,
+        "Hex": "50362B"
+      },
+      "Colour Maskless": {
+        "R": 0.401978,
+        "G": 0.309469,
+        "B": 0.278894,
+        "A": 1.0,
+        "Hex": "AA9790"
+      },
+      "Layer One Colour": {
+        "R": 0.401978,
+        "G": 0.238398,
+        "B": 0.238398,
+        "A": 0.0,
+        "Hex": "AA8686"
+      },
+      "Layer Two Colour": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      },
+      "Layer Three Colour": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      }
+    },
+    "Scalars": {
+      "Dirt Amount": 60.0,
+      "Dirt Mix": 1.0,
+      "Maskless UV Scale": 1.0,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.8,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

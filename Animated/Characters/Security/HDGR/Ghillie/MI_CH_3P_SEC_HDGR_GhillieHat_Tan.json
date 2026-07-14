@@ -1,0 +1,50 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Security/HDGR/Ghillie/Textures/T_CH_3P_SEC_HDGR_GhillieSuit_BC.T_CH_3P_SEC_HDGR_GhillieSuit_BC",
+    "T_CH_3P_SEC_HDGR_GhillieSuit_BC": "Insurgency/Content/Animated/Characters/Security/HDGR/Ghillie/Textures/T_CH_3P_SEC_HDGR_GhillieSuit_BC.T_CH_3P_SEC_HDGR_GhillieSuit_BC",
+    "Roughness/Metalness/Occlusion": "Insurgency/Content/Animated/Characters/Security/HDGR/Ghillie/Textures/T_CH_3P_SEC_HDGR_GhillieSuit_M.T_CH_3P_SEC_HDGR_GhillieSuit_M",
+    "T_CH_3P_SEC_HDGR_GhillieSuit_M": "Insurgency/Content/Animated/Characters/Security/HDGR/Ghillie/Textures/T_CH_3P_SEC_HDGR_GhillieSuit_M.T_CH_3P_SEC_HDGR_GhillieSuit_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Security/HDGR/Ghillie/Textures/T_CH_3P_SEC_HDGR_GhillieSuit_N.T_CH_3P_SEC_HDGR_GhillieSuit_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Security/HDGR/Ghillie/Textures/T_CH_3P_SEC_HDGR_GhillieSuit_N.T_CH_3P_SEC_HDGR_GhillieSuit_N"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 0,
+    "Colors": {
+      "Tint Channel": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "FF0000"
+      },
+      "Colour Maskless": {
+        "R": 0.4,
+        "G": 0.3,
+        "B": 0.2,
+        "A": 1.0,
+        "Hex": "AA957C"
+      }
+    },
+    "Scalars": {
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "TintBaseColour": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

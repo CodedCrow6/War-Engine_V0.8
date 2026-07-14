@@ -1,0 +1,79 @@
+{
+  "Textures": {
+    "TattooLeft Mask": "Insurgency/Content/Animated/Characters/Security/Patterns/T_CH_3P_SEC_PAT_TattooTest.T_CH_3P_SEC_PAT_TattooTest",
+    "T_CH_3P_SEC_PAT_TattooTest": "Insurgency/Content/Animated/Characters/Security/Patterns/T_CH_3P_SEC_PAT_TattooTest.T_CH_3P_SEC_PAT_TattooTest",
+    "TattooRight Mask": "Insurgency/Content/Animated/Characters/Security/Patterns/T_CH_3P_SEC_PAT_TattooTest.T_CH_3P_SEC_PAT_TattooTest",
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_3P_SH_ARMS_Arms_Male_BC.T_CH_3P_SH_ARMS_Arms_Male_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_3P_SH_ARMS_Arms_Male_BC.T_CH_3P_SH_ARMS_Arms_Male_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_3P_SH_ARMS_Arms_Male_M.T_CH_3P_SH_ARMS_Arms_Male_M",
+    "PM_SpecularMasks": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_3P_SH_ARMS_Arms_Male_M.T_CH_3P_SH_ARMS_Arms_Male_M",
+    "T_CH_3P_SH_ARMS_Arms_Male_M": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_3P_SH_ARMS_Arms_Male_M.T_CH_3P_SH_ARMS_Arms_Male_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_3P_SH_ARMS_Arms_Male_N.T_CH_3P_SH_ARMS_Arms_Male_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Shared/ARM/Textures/T_CH_3P_SH_ARMS_Arms_Male_N.T_CH_3P_SH_ARMS_Arms_Male_N"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 5,
+    "Colors": {
+      "TattooLeft Channel": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "TattooLeft Color": {
+        "R": 0.01,
+        "G": 0.01,
+        "B": 0.01,
+        "A": 1.0,
+        "Hex": "191919"
+      },
+      "TattooRight Channel": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "TattooRight Color": {
+        "R": 0.01,
+        "G": 0.01,
+        "B": 0.01,
+        "A": 1.0,
+        "Hex": "191919"
+      },
+      "Skin Tint": {
+        "R": 0.3,
+        "G": 0.15,
+        "B": 0.075,
+        "A": 1.0,
+        "Hex": "956C4D"
+      }
+    },
+    "Scalars": {
+      "TattooLeft Alpha": 0.0,
+      "TattooRight Alpha": 0.0,
+      "RoughnessMax": 0.89174,
+      "RoughnessMin": 0.247619,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Use Tattoos": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_SubsurfaceProfile",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

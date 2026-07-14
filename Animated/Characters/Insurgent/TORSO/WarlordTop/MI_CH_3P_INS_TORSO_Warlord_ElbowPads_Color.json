@@ -1,0 +1,64 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_3P_INS_TORSO_Warlord_ElbowPads_BC.T_CH_3P_INS_TORSO_Warlord_ElbowPads_BC",
+    "T_CH_3P_INS_TORSO_Warlord_ElbowPads_BC": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_3P_INS_TORSO_Warlord_ElbowPads_BC.T_CH_3P_INS_TORSO_Warlord_ElbowPads_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_3P_INS_TORSO_Warlord_ElbowPads_M.T_CH_3P_INS_TORSO_Warlord_ElbowPads_M",
+    "T_CH_3P_INS_TORSO_Warlord_ElbowPads_M": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_3P_INS_TORSO_Warlord_ElbowPads_M.T_CH_3P_INS_TORSO_Warlord_ElbowPads_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_3P_INS_TORSO_Warlord_ElbowPads_N.T_CH_3P_INS_TORSO_Warlord_ElbowPads_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_3P_INS_TORSO_Warlord_ElbowPads_N.T_CH_3P_INS_TORSO_Warlord_ElbowPads_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_3P_INS_TORSO_Warlord_ElbowPads_MK.T_CH_3P_INS_TORSO_Warlord_ElbowPads_MK",
+    "T_CH_3P_INS_TORSO_Warlord_ElbowPads_MK": "Insurgency/Content/Animated/Characters/Insurgent/TORSO/WarlordTop/Textures/T_CH_3P_INS_TORSO_Warlord_ElbowPads_MK.T_CH_3P_INS_TORSO_Warlord_ElbowPads_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.03,
+        "G": 0.025709,
+        "B": 0.014526,
+        "A": 1.0,
+        "Hex": "302C20"
+      },
+      "Colour Maskless": {
+        "R": 0.03,
+        "G": 0.03,
+        "B": 0.03,
+        "A": 1.0,
+        "Hex": "303030"
+      },
+      "Layer One Colour": {
+        "R": 0.204861,
+        "G": 0.302396,
+        "B": 0.666667,
+        "A": 1.0,
+        "Hex": "7D96D6"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.75,
+      "Maskless UV Scale": 1.0,
+      "Metalness Input": 0.0,
+      "Roughness Input": 0.8,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "Use Maskless": true,
+      "Use Pattern Maskless": false
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

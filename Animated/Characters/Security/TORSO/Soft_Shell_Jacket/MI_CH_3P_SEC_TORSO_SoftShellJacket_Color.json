@@ -1,0 +1,93 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Security/TORSO/Soft_Shell_Jacket/Textures/T_CH_3P_SEC_soft_shell_jacket_BC.T_CH_3P_SEC_soft_shell_jacket_BC",
+    "T_CH_3P_SEC_soft_shell_jacket_BC": "Insurgency/Content/Animated/Characters/Security/TORSO/Soft_Shell_Jacket/Textures/T_CH_3P_SEC_soft_shell_jacket_BC.T_CH_3P_SEC_soft_shell_jacket_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Security/TORSO/Soft_Shell_Jacket/Textures/T_CH_3P_SEC_soft_shell_jacket_M.T_CH_3P_SEC_soft_shell_jacket_M",
+    "T_CH_3P_SEC_soft_shell_jacket_M": "Insurgency/Content/Animated/Characters/Security/TORSO/Soft_Shell_Jacket/Textures/T_CH_3P_SEC_soft_shell_jacket_M.T_CH_3P_SEC_soft_shell_jacket_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Security/TORSO/Soft_Shell_Jacket/Textures/T_CH_3P_SEC_soft_shell_jacket_N.T_CH_3P_SEC_soft_shell_jacket_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Security/TORSO/Soft_Shell_Jacket/Textures/T_CH_3P_SEC_soft_shell_jacket_N.T_CH_3P_SEC_soft_shell_jacket_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Security/TORSO/Soft_Shell_Jacket/Textures/T_CH_3P_SEC_soft_shell_jacket_plain_MK.T_CH_3P_SEC_soft_shell_jacket_plain_MK",
+    "T_CH_3P_SEC_soft_shell_jacket_plain_MK": "Insurgency/Content/Animated/Characters/Security/TORSO/Soft_Shell_Jacket/Textures/T_CH_3P_SEC_soft_shell_jacket_plain_MK.T_CH_3P_SEC_soft_shell_jacket_plain_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Dirt Color": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "000000"
+      },
+      "Colour Maskless": {
+        "R": 0.121159,
+        "G": 0.140625,
+        "B": 0.090477,
+        "A": 0.0,
+        "Hex": "626955"
+      },
+      "Layer One Colour": {
+        "R": 0.121159,
+        "G": 0.140625,
+        "B": 0.090477,
+        "A": 0.0,
+        "Hex": "626955"
+      },
+      "Layer Two Colour": {
+        "R": 0.121159,
+        "G": 0.140625,
+        "B": 0.090477,
+        "A": 0.0,
+        "Hex": "626955"
+      },
+      "Layer Three Colour": {
+        "R": 0.121159,
+        "G": 0.140625,
+        "B": 0.090477,
+        "A": 0.0,
+        "Hex": "626955"
+      },
+      "Layer Four Colour": {
+        "R": 0.230698,
+        "G": 0.354,
+        "B": 0.190806,
+        "A": 0.0,
+        "Hex": "84A179"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.657143,
+      "Layer One UV Scale": 1.3,
+      "Layer One UV Shift": 7.0,
+      "Layer Two UV Scale": 1.3,
+      "Layer Two UV Shift": -1.0,
+      "Layer Three UV Scale": 1.3,
+      "Layer Three UV Shift": 0.0,
+      "Layer Four UV Scale": 1.3,
+      "Layer Four UV Shift": 0.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": true,
+      "Use Three Layer Mask": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

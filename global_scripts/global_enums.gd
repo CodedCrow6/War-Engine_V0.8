@@ -1,0 +1,4 @@
+extends Node
+
+enum Scene_Type {UI, GAME, OVERLAY, NULL}
+enum FACTIONS {BLUFOR, OPTFOR, REBEL, CIVILIAN}

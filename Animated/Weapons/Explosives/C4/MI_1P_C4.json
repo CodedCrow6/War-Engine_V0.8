@@ -1,0 +1,37 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Weapons/Explosives/C4/Textures/T_1P_C4_BC.T_1P_C4_BC",
+    "Albedo": "Insurgency/Content/Animated/Weapons/Explosives/C4/Textures/T_1P_C4_BC.T_1P_C4_BC",
+    "PM_Normals": "Insurgency/Content/Animated/Weapons/Explosives/C4/Textures/T_1P_C4_N.T_1P_C4_N",
+    "Normal": "Insurgency/Content/Animated/Weapons/Explosives/C4/Textures/T_1P_C4_N.T_1P_C4_N",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Weapons/Explosives/C4/Textures/T_1P_C4_M.T_1P_C4_M",
+    "T_1P_C4_M": "Insurgency/Content/Animated/Weapons/Explosives/C4/Textures/T_1P_C4_M.T_1P_C4_M"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "Adjust Roughness": 1.0,
+      "Metalness Input": 0.75,
+      "Roughness Input": 0.4,
+      "Distance Bias": -6.0,
+      "Distance Normalize": 150.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "DitheredLODTransition": true,
+        "BlendMode": "BLEND_Masked",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

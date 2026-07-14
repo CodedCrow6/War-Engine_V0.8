@@ -1,0 +1,33 @@
+{
+  "Textures": {
+    "BaseTexture": "Insurgency/Content/Animated/Particles/Textures/MuzzleFlash/T_RingFlash_01.T_RingFlash_01",
+    "T_RingFlash_01": "Insurgency/Content/Animated/Particles/Textures/MuzzleFlash/T_RingFlash_01.T_RingFlash_01"
+  },
+  "Parameters": {
+    "BlendMode": 2,
+    "ShadingModel": 0,
+    "Colors": {},
+    "Scalars": {
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Alpha Erosion": true
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true,
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Unlit",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": false,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": true,
+    "IsNull": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Security/HEAD/Kurd/Kurd01_FM/Textures/T_CH_3P_SEC_HEAD_Kurd01_FM_BC.T_CH_3P_SEC_HEAD_Kurd01_FM_BC",
+    "Albedo": "Insurgency/Content/Animated/Characters/Security/HEAD/Kurd/Kurd01_FM/Textures/T_CH_3P_SEC_HEAD_Kurd01_FM_BC.T_CH_3P_SEC_HEAD_Kurd01_FM_BC",
+    "Masks": "Insurgency/Content/Animated/Characters/Security/HEAD/Kurd/Kurd01_FM/Textures/T_CH_3P_SEC_HEAD_Kurd01_FM_M.T_CH_3P_SEC_HEAD_Kurd01_FM_M",
+    "T_CH_3P_SEC_HEAD_Kurd01_FM_M": "Insurgency/Content/Animated/Characters/Security/HEAD/Kurd/Kurd01_FM/Textures/T_CH_3P_SEC_HEAD_Kurd01_FM_M.T_CH_3P_SEC_HEAD_Kurd01_FM_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Security/HEAD/Kurd/Kurd01_FM/Textures/T_CH_3P_SEC_HEAD_Kurd01_FM_N.T_CH_3P_SEC_HEAD_Kurd01_FM_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Security/HEAD/Kurd/Kurd01_FM/Textures/T_CH_3P_SEC_HEAD_Kurd01_FM_N.T_CH_3P_SEC_HEAD_Kurd01_FM_N"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 5,
+    "Colors": {
+      "Skin Tint": {
+        "R": 0.7,
+        "G": 0.55,
+        "B": 0.5,
+        "A": 1.0,
+        "Hex": "DAC4BC"
+      }
+    },
+    "Scalars": {
+      "RoughnessMax": 0.954233,
+      "RoughnessMin": 0.2,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_SubsurfaceProfile",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

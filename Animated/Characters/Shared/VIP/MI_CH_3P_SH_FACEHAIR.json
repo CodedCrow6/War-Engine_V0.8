@@ -1,0 +1,56 @@
+{
+  "Textures": {
+    "PM_Diffuse": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_BC.Al_Hair_BC",
+    "Diffuse": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_BC.Al_Hair_BC",
+    "Alpha": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_Alpha.Al_Hair_Alpha",
+    "Al_Hair_Alpha": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_Alpha.Al_Hair_Alpha",
+    "Depth": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_Depth.Al_Hair_Depth",
+    "Al_Hair_Depth": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_Depth.Al_Hair_Depth",
+    "Root": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_Root.Al_Hair_Root",
+    "Al_Hair_Root": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_Root.Al_Hair_Root",
+    "Unique_Hair_Value": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_ID.Al_Hair_ID",
+    "Al_Hair_ID": "Insurgency/Content/Animated/Characters/Security/BEARD/Textures/Al_Hair_ID.Al_Hair_ID"
+  },
+  "Parameters": {
+    "BlendMode": 1,
+    "ShadingModel": 7,
+    "Colors": {
+      "RootColor": {
+        "R": 0.104167,
+        "G": 0.104167,
+        "B": 0.104167,
+        "A": 1.0,
+        "Hex": "5B5B5B"
+      },
+      "TipColor": {
+        "R": 0.15625,
+        "G": 0.15625,
+        "B": 0.15625,
+        "A": 1.0,
+        "Hex": "6E6E6E"
+      }
+    },
+    "Scalars": {
+      "Grease": 0.35,
+      "Root Occlusion": 1.0,
+      "Root Tightness": 1.0,
+      "Tip Bias": -0.1,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {},
+    "Properties": {
+      "BasePropertyOverrides": {
+        "TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_Hair",
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": false,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "Textures": {
+    "Base Colour": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Dealer_Glasses/Textures/T_CH_3P_INS_EYEWEAR_Dealer_BC.T_CH_3P_INS_EYEWEAR_Dealer_BC",
+    "T_CH_3P_INS_EYEWEAR_Dealer_BC": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Dealer_Glasses/Textures/T_CH_3P_INS_EYEWEAR_Dealer_BC.T_CH_3P_INS_EYEWEAR_Dealer_BC",
+    "Roughness/Metalness/AO": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Dealer_Glasses/Textures/T_CH_3P_INS_EYEWEAR_Dealer_M.T_CH_3P_INS_EYEWEAR_Dealer_M",
+    "T_CH_3P_INS_EYEWEAR_Dealer_M": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Dealer_Glasses/Textures/T_CH_3P_INS_EYEWEAR_Dealer_M.T_CH_3P_INS_EYEWEAR_Dealer_M",
+    "PM_Normals": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Dealer_Glasses/Textures/T_CH_3P_INS_EYEWEAR_Dealer_N.T_CH_3P_INS_EYEWEAR_Dealer_N",
+    "Normal": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Dealer_Glasses/Textures/T_CH_3P_INS_EYEWEAR_Dealer_N.T_CH_3P_INS_EYEWEAR_Dealer_N",
+    "Mask": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Dealer_Glasses/Textures/T_CH_3P_INS_EYEWEAR_Dealer_MK.T_CH_3P_INS_EYEWEAR_Dealer_MK",
+    "T_CH_3P_INS_EYEWEAR_Dealer_MK": "Insurgency/Content/Animated/Characters/Insurgent/EYEWEAR/Dealer_Glasses/Textures/T_CH_3P_INS_EYEWEAR_Dealer_MK.T_CH_3P_INS_EYEWEAR_Dealer_MK"
+  },
+  "Parameters": {
+    "BlendMode": 0,
+    "ShadingModel": 0,
+    "Colors": {
+      "Colour Maskless": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "FFFFFF"
+      },
+      "Layer One Colour": {
+        "R": 1.0,
+        "G": 0.708333,
+        "B": 0.3,
+        "A": 1.0,
+        "Hex": "FFDB95"
+      },
+      "Layer Two Colour": {
+        "R": 0.3564,
+        "G": 0.242281,
+        "B": 0.102242,
+        "A": 1.0,
+        "Hex": "A1875A"
+      },
+      "Layer Three Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      },
+      "Layer Four Colour": {
+        "R": 0.0,
+        "G": 0.0,
+        "B": 0.0,
+        "A": 0.0,
+        "Hex": "000000"
+      }
+    },
+    "Scalars": {
+      "Dirt Mix": 0.6,
+      "Roughness Input": 0.5,
+      "Roughness Multiplier": 1.0,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "Base Color is Mask": true,
+      "UseMaskingSystem": true,
+      "UseMultiLayerMasking": true,
+      "Use Maskless": true,
+      "Use One Layer Mask": true,
+      "Use Two Layer Mask": false
+    },
+    "Properties": {
+      "bHasStaticPermutationResource": true,
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    },
+    "HasTopDiffuse": true,
+    "HasTopNormals": true,
+    "HasTopSpecularMasks": false,
+    "HasTopEmissive": false,
+    "IsTranslucent": false,
+    "IsNull": false
+  }
+}

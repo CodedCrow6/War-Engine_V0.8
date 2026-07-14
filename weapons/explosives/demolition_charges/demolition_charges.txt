@@ -1,0 +1,7 @@
+C4
+Breaching Charge
+Remote Detonated Explosive Charge
+Satchel Charge:
+	Origin: United States
+Type: Heavy Manual Demolition Charge
+Description: A canvas bag containing multiple blocks of C4 or TNT (usually 5–10 lbs). It is significantly more powerful than a single Demo Charge. It is used for destroying heavy structures, bridges, or armored vehicles. Like the Demo Charge, it is placed manually and detonated remotely, but its larger blast radius makes it more dangerous to the user if they are not behind cover.
